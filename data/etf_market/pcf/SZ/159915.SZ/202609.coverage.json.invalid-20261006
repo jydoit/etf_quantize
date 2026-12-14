@@ -1,0 +1,1 @@
+python etf_market_ingest.py --all

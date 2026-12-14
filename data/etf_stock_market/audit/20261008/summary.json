@@ -1,0 +1,313 @@
+{
+  "requested_range": [
+    "20230101",
+    "20261001"
+  ],
+  "universe_rows": 6044,
+  "universe_unique": 6044,
+  "universe_by_market": {
+    "CN": 5285,
+    "HK": 759
+  },
+  "daily_files": 5944,
+  "total_rows": 5123145,
+  "missing_daily": 100,
+  "missing_by_market": {
+    "CN": 89,
+    "HK": 11
+  },
+  "latest_run_selected": {
+    "HK": 759
+  },
+  "latest_run_errors": [],
+  "latest_run_issues": [
+    {
+      "market": "HK",
+      "ts_code": "00823.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02830.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02910.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02915.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02922.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02940.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02943.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02979.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "02983.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "03033.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    },
+    {
+      "market": "HK",
+      "ts_code": "03167.HK",
+      "reason": "No matching stock basic record; daily skipped"
+    }
+  ],
+  "reference_calendar": {
+    "CN": {
+      "source": "dates present in at least half of local long-listed active securities",
+      "seed_stocks": 4707,
+      "minimum_stock_count": 2354,
+      "days": 908,
+      "first": "20230103",
+      "last": "20260930",
+      "common_last": "20260930"
+    },
+    "HK": {
+      "source": "dates present in at least half of local long-listed active securities",
+      "seed_stocks": 522,
+      "minimum_stock_count": 261,
+      "days": 919,
+      "first": "20230103",
+      "last": "20260930",
+      "common_last": "20260930"
+    },
+    "US": {
+      "source": "dates present in at least half of local long-listed active securities",
+      "seed_stocks": 0,
+      "minimum_stock_count": 1,
+      "days": 0,
+      "first": "",
+      "last": "",
+      "common_last": ""
+    }
+  },
+  "market_statistics": {
+    "CN": {
+      "files": 5196,
+      "rows": 4568616,
+      "first": "20230103",
+      "last": "20260930",
+      "first_dates": {
+        "20230103": 4723,
+        "20230410": 10,
+        "20230712": 5,
+        "20230216": 4,
+        "20230627": 4,
+        "20230404": 4,
+        "20230418": 4,
+        "20230719": 4
+      },
+      "last_dates": {
+        "20260930": 5174,
+        "20260929": 3,
+        "20260914": 2,
+        "20260903": 1,
+        "20250813": 1,
+        "20260831": 1,
+        "20260921": 1,
+        "20260918": 1,
+        "20251013": 1,
+        "20260421": 1,
+        "20260121": 1,
+        "20251229": 1
+      },
+      "basic_statuses": {
+        "L": 5185,
+        "D": 11
+      },
+      "gap_review_files": 848,
+      "head_review_files": 5,
+      "tail_review_files": 22,
+      "internal_gap_review_files": 840
+    },
+    "HK": {
+      "files": 748,
+      "rows": 554529,
+      "first": "20230103",
+      "last": "20260930",
+      "first_dates": {
+        "20230103": 535,
+        "20260626": 5,
+        "20260709": 4,
+        "20260330": 4,
+        "20260629": 3,
+        "20250709": 3,
+        "20251028": 3,
+        "20250623": 3
+      },
+      "last_dates": {
+        "20260930": 733,
+        "20260331": 3,
+        "20260831": 3,
+        "20260114": 1,
+        "20260310": 1,
+        "20260630": 1,
+        "20260319": 1,
+        "20250729": 1,
+        "20250305": 1,
+        "20251128": 1,
+        "20260123": 1,
+        "20251111": 1
+      },
+      "basic_statuses": {
+        "L": 742,
+        "D": 6
+      },
+      "gap_review_files": 112,
+      "head_review_files": 6,
+      "tail_review_files": 15,
+      "internal_gap_review_files": 105
+    },
+    "US": {
+      "files": 0,
+      "rows": 0,
+      "first": "",
+      "last": "",
+      "first_dates": {},
+      "last_dates": {},
+      "basic_statuses": {},
+      "gap_review_files": 0,
+      "head_review_files": 0,
+      "tail_review_files": 0,
+      "internal_gap_review_files": 0
+    }
+  },
+  "quality_checks": {
+    "duplicate_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "invalid_dates": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "wrong_code_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "nonascending": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "outside_range_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "missing_core_rows": {
+      "files": 1,
+      "rows": 1,
+      "sample_codes": [
+        "03900.HK"
+      ]
+    },
+    "nonnumeric_core_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "negative_price_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "negative_volume_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "high_below_low_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    },
+    "pct_mismatch_rows": {
+      "files": 169,
+      "rows": 1155,
+      "sample_codes": [
+        "00008.HK",
+        "00038.HK",
+        "00087.HK",
+        "00107.HK",
+        "00119.HK",
+        "00123.HK",
+        "00135.HK",
+        "00142.HK",
+        "00151.HK",
+        "00152.HK"
+      ]
+    },
+    "zero_ohlc_rows": {
+      "files": 1,
+      "rows": 1,
+      "sample_codes": [
+        "03900.HK"
+      ]
+    },
+    "weekend_rows": {
+      "files": 0,
+      "rows": 0,
+      "sample_codes": []
+    }
+  },
+  "gap_review_only": true,
+  "read_errors": [],
+  "note": "No network requests or source-file modifications. Gaps can be suspensions or nonstandard securities.",
+  "changed_during_audit": [],
+  "added_during_audit": [],
+  "missing_code_categories": {
+    "bond_in_stock_universe": 49,
+    "stock_basic_unmatched": 12,
+    "BJ_old_code_mapping": 39
+  },
+  "BJ_old_codes_with_same_name_new_code_daily": 38,
+  "active_stocks_ending_before_common_last": {
+    "CN": 11,
+    "HK": 9
+  },
+  "confirmed_local_row_anomalies": [
+    {
+      "market": "HK",
+      "ts_code": "03900.HK",
+      "trade_date": "20250324",
+      "name": "绿城中国",
+      "open": null,
+      "high": 0,
+      "low": 0,
+      "close": 12.08
+    }
+  ],
+  "cutoff_holiday_sources": [
+    "https://www.sse.com.cn/disclosure/announcement/general/c/c_20260915_10832273.shtml",
+    "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf"
+  ]
+}

@@ -1,0 +1,749 @@
+﻿ts_code,source_market,name,fullname,enname,cn_spell,market,list_status,list_date,delist_date,trade_unit,isin,curr_type
+00001.HK,HK,长和,长江和记实业有限公司,CK Hutchison Holdings Ltd.,CH,主板,L,19721101,,500.0,KYG217651051,HKD
+00002.HK,HK,中电控股,中电控股有限公司,CLP Holdings Ltd.,ZDKG,主板,L,19800102,,500.0,HK0002007356,HKD
+00003.HK,HK,香港中华煤气,香港中华煤气有限公司,The Hong Kong and China Gas Co. Ltd.,XGZHMQ,主板,L,19600411,,1000.0,HK0003000038,HKD
+00004.HK,HK,九龙仓集团,九龙仓集团有限公司,The Wharf (Holdings) Limited,JLCJT,主板,L,19210101,,1000.0,HK0004000045,HKD
+00005.HK,HK,汇丰控股,汇丰控股有限公司,HSBC Holdings plc,HFKG,主板,L,19800102,,400.0,GB0005405286,HKD
+00006.HK,HK,电能实业,电能实业有限公司,Power Assets Holdings Limited,DNSY,主板,L,19760816,,500.0,HK0006000050,HKD
+00008.HK,HK,电讯盈科,电讯盈科有限公司,PCCW Ltd.,DXYK,主板,L,19941018,,1000.0,HK0008011667,HKD
+00010.HK,HK,恒隆集团,恒隆集团有限公司,Hang Lung Group Ltd.,HLJT,主板,L,19721012,,1000.0,HK0010000088,HKD
+00011.HK,HK,恒生银行,恒生银行有限公司,Hang Seng Bank Ltd.,HSYH,主板,D,19720620,20260128,100.0,HK0011000095,HKD
+00012.HK,HK,恒基地产,恒基兆业地产有限公司,Henderson Land Development Co. Ltd.,HJDC,主板,L,19810723,,1000.0,HK0012000102,HKD
+00013.HK,HK,和黄医药,和黄医药(中国)有限公司,Hutchmed (China) Limited,HHYY,主板,L,20210630,,500.0,KYG4672N1198,HKD
+00014.HK,HK,希慎兴业,希慎兴业有限公司,Hysan Development Co. Ltd.,XSXY,主板,L,19810918,,1000.0,HK0014000126,HKD
+00016.HK,HK,新鸿基地产,新鸿基地产发展有限公司,Sun Hung Kai Properties Ltd.,XHJDC,主板,L,19720908,,500.0,HK0016000132,HKD
+00017.HK,HK,新世界发展,新世界发展有限公司,New World Development Co. Ltd.,XSJFZ,主板,L,19721123,,1000.0,HK0000608585,HKD
+00019.HK,HK,太古股份公司A,太古股份有限公司A,Swire Pacific Limited A,TGGFGSA,主板,L,19590414,,500.0,HK0019000162,HKD
+00020.HK,HK,商汤-W,商汤集团股份有限公司,SenseTime Group Inc.,STW,主板,L,20211230,,1000.0,KYG8062L1041,HKD
+00023.HK,HK,东亚银行,东亚银行有限公司,"The Bank of East Asia, Ltd.",DYYH,主板,L,19210101,,200.0,HK0023000190,HKD
+00027.HK,HK,银河娱乐,银河娱乐集团有限公司,Galaxy Entertainment Group Limited,YHYL,主板,L,19911007,,1000.0,HK0027032686,HKD
+00038.HK,HK,第一拖拉机股份,第一拖拉机股份有限公司,First Tractor Company Limited,DYTLJGF,主板,L,19970623,,2000.0,CNE100000320,HKD
+00041.HK,HK,鹰君,鹰君集团有限公司,Great Eagle Holdings Limited,YJ,主板,L,19721026,,1000.0,BMG4069C1486,HKD
+00066.HK,HK,港铁公司,香港铁路有限公司,MTR Corporation Ltd.,GTGS,主板,L,20001005,,500.0,HK0066009694,HKD
+00068.HK,HK,MANYCORE TECH,Manycore Tech Inc.,Manycore Tech Inc.,MANYCORETECH,主板,L,20260417,,500.0,KYG5860M1024,HKD
+00081.HK,HK,中国海外宏洋集团,中国海外宏洋集团有限公司,China Overseas Grand Oceans Group Limited,ZGHWHYJT,主板,L,19840426,,1000.0,HK0000065737,HKD
+00083.HK,HK,信和置业,信和置业有限公司,Sino Land Co. Ltd.,XHZY,主板,L,19810408,,2000.0,HK0083000502,HKD
+00087.HK,HK,太古股份公司B,太古股份有限公司B,Swire Pacific Limited B,TGGFGSB,主板,L,19730501,,2500.0,HK0087000532,HKD
+00100.HK,HK,MINIMAX-W,MiniMax Group Inc.,MiniMax Group Inc.,MINIMAXW,主板,L,20260109,,20.0,KYG6181S1093,HKD
+00101.HK,HK,恒隆地产,恒隆地产有限公司,Hang Lung Properties Ltd.,HLDC,主板,L,19540101,,1000.0,HK0101000591,HKD
+00107.HK,HK,四川成渝高速公路,四川成渝高速公路集团股份有限公司,Sichuan Expressway Group Company Limited,SCCYGSGL,主板,L,19971007,,2000.0,CNE100000494,HKD
+00119.HK,HK,保利置业集团,保利置业集团有限公司,"Poly Property Group Co.,Limited",BLZYJT,主板,L,19730830,,1000.0,HK0119000674,HKD
+00123.HK,HK,越秀地产,越秀地产股份有限公司,Yuexiu Property Company Limited,YXDC,主板,L,19921215,,1000.0,HK0000745908,HKD
+00135.HK,HK,昆仑能源,昆仑能源有限公司,Kunlun Energy Company Limited,KLNY,主板,L,19730313,,2000.0,BMG5320C1082,HKD
+00136.HK,HK,中国儒意,中国儒意控股有限公司,China Ruyi Holdings Limited,ZGRY,主板,L,19970925,,4000.0,BMG4404N1149,HKD
+00142.HK,HK,第一太平,第一太平有限公司,First Pacific Co. Ltd.,DYTP,主板,L,19880912,,2000.0,BMG348041077,HKD
+00144.HK,HK,招商局港口,招商局港口控股有限公司,China Merchants Port Holdings Company Limited,ZSJGK,主板,L,19920715,,2000.0,HK0144000764,HKD
+00148.HK,HK,建滔集团,建滔集团有限公司,Kingboard Holdings Limited,JTJT,主板,L,19931008,,500.0,KYG525621408,HKD
+00151.HK,HK,中国旺旺,中国旺旺控股有限公司,Want Want China Holdings Ltd.,ZGWW,主板,L,20080326,,1000.0,KYG9431R1039,HKD
+00152.HK,HK,深圳国际,深圳国际控股有限公司,Shenzhen International Holdings Limited,SZGJ,主板,L,19720925,,500.0,BMG8086V1467,HKD
+00165.HK,HK,中国光大控股,中国光大控股有限公司,China Everbright Ltd.,ZGGDKG,主板,L,19730226,,2000.0,HK0165000859,HKD
+00168.HK,HK,青岛啤酒股份,青岛啤酒股份有限公司,Tsingtao Brewery Company Limited,QDPJGF,主板,L,19930715,,500.0,CNE1000004K1,HKD
+00173.HK,HK,嘉华国际,嘉华国际集团有限公司,K. Wah International Holdings Ltd.,JHGJ,主板,L,19870206,,1000.0,BMG5321P1169,HKD
+00175.HK,HK,吉利汽车,吉利汽车控股有限公司,Geely Automobile Holdings Limited,JLQC,主板,L,19730223,,1000.0,KYG3777B1032,HKD
+00177.HK,HK,江苏宁沪高速公路,江苏宁沪高速公路股份有限公司,Jiangsu Expressway Company Limited,JSNHGSGL,主板,L,19970627,,2000.0,CNE1000003J5,HKD
+00179.HK,HK,德昌电机控股,德昌电机控股有限公司,Johnson Electric Holdings Ltd.,DCDJKG,主板,L,19840711,,500.0,BMG5150J1577,HKD
+00187.HK,HK,京城机电股份,北京京城机电股份有限公司,Beijing Jingcheng Machinery Electric Company Limited,JCJDGF,主板,L,19930806,,2000.0,CNE100000270,HKD
+00189.HK,HK,东岳集团,东岳集团有限公司,Dongyue Group Limited,DYJT,主板,L,20071210,,1000.0,KYG2816P1072,HKD
+00200.HK,HK,新濠国际发展,新濠国际发展有限公司,Melco International Development Ltd.,XHGJFZ,主板,L,19810813,,1000.0,HK0200030994,HKD
+00220.HK,HK,统一企业中国,统一企业中国控股有限公司,Uni-President China Holdings Ltd.,TYQYZG,主板,L,20071217,,1000.0,KYG9222R1065,HKD
+00241.HK,HK,阿里健康,阿里健康信息技术有限公司,Alibaba Health Information Technology Limited,ALJK,主板,L,19720706,,2000.0,BMG0171K1018,HKD
+00257.HK,HK,光大环境,中国光大环境(集团)有限公司,China Everbright Environment Group Ltd.,GDHJ,主板,L,19730101,,1000.0,HK0257001336,HKD
+00267.HK,HK,中信股份,中国中信股份有限公司,CITIC Limited,ZXGF,主板,L,19860226,,1000.0,HK0267001375,HKD
+00268.HK,HK,金蝶国际,金蝶国际软件集团有限公司,Kingdee International Software Group Company Limited,JDGJ,主板,L,20050720,,1000.0,KYG525681477,HKD
+00270.HK,HK,粤海投资,粤海投资有限公司,Guangdong Investment Ltd.,YHTZ,主板,L,19730105,,2000.0,HK0270001396,HKD
+00272.HK,HK,瑞安房地产,瑞安房地产有限公司,Shui On Land Limited,RAFDC,主板,L,20061004,,500.0,KYG811511131,HKD
+00285.HK,HK,比亚迪电子,比亚迪电子(国际)有限公司,BYD Electronic (International) Company Limited,BYDDZ,主板,L,20071220,,500.0,HK0285041858,HKD
+00288.HK,HK,万洲国际,万洲国际有限公司,WH Group Limited,WZGJ,主板,L,20140805,,500.0,KYG960071028,HKD
+00290.HK,HK,国富量子,国富量子创新有限公司,GoFintech Quantum Innovation Limited,GFLZ,主板,L,20010503,,500.0,KYG2118A1132,HKD
+00291.HK,HK,华润啤酒,华润啤酒(控股)有限公司,China Resources Beer (Holdings) Company Limited,HRPJ,主板,L,19731115,,500.0,HK0291001490,HKD
+00293.HK,HK,国泰航空,国泰航空有限公司,Cathay Pacific Airways Ltd.,GTHK,主板,L,19860515,,1000.0,HK0293001514,HKD
+00297.HK,HK,中化化肥,中化化肥控股有限公司,Sinofert Holdings Limited,ZHHF,主板,L,19960930,,2000.0,BMG8403G1033,HKD
+00300.HK,HK,美的集团,美的集团股份有限公司,"Midea Group Co., Ltd.",MDJT,主板,L,20240917,,100.0,CNE100006M58,HKD
+00303.HK,HK,VTECH HOLDINGS,伟易达集团有限公司,VTech Holdings Ltd.,VTECHHOLDINGS,主板,L,19921105,,100.0,BMG9400S1329,HKD
+00308.HK,HK,香港中旅,香港中旅国际投资有限公司,China Travel International Investment Hong Kong Ltd.,XGZL,主板,L,19921111,,2000.0,HK0308001558,HKD
+00314.HK,HK,思派健康,思派健康科技有限公司,"Sipai Health Technology Co., Ltd.",SPJK,主板,L,20221223,,200.0,KYG8192S1021,HKD
+00316.HK,HK,东方海外国际,东方海外(国际)有限公司,Orient Overseas (International) Ltd.,DFHWGJ,主板,L,19920731,,500.0,BMG677491539,HKD
+00317.HK,HK,中船防务,中船海洋与防务装备股份有限公司,CSSC Offshore & Marine Engineering (Group) Company Limited,ZCFW,主板,L,19930806,,2000.0,CNE100000395,HKD
+00322.HK,HK,康师傅控股,康师傅控股有限公司,Tingyi (Cayman Islands) Holding Corp.,KSFKG,主板,L,19960205,,2000.0,KYG8878S1030,HKD
+00323.HK,HK,马鞍山钢铁股份,马鞍山钢铁股份有限公司,Maanshan Iron & Steel Company Limited,MASGTGF,主板,L,19931103,,2000.0,CNE1000003R8,HKD
+00325.HK,HK,布鲁可,布鲁可集团有限公司,Bloks Group Limited,BLK,主板,L,20250110,,300.0,KYG1R24P1085,HKD
+00327.HK,HK,百富环球,百富环球科技有限公司,PAX Global Technology Limited,BFHQ,主板,L,20101220,,1000.0,BMG6955J1036,HKD
+00336.HK,HK,华宝国际,华宝国际控股有限公司,Huabao International Holdings Ltd.,HBGJ,主板,L,19920122,,1000.0,BMG4639H1227,HKD
+00338.HK,HK,上海石油化工股份,中国石化上海石油化工股份有限公司,Sinopec Shanghai Petrochemical Company Limited,SHSYHGGF,主板,L,19930726,,2000.0,CNE1000004C8,HKD
+00340.HK,HK,潼关黄金,潼关黄金集团有限公司,Tongguan Gold Group Limited,TGHJ,主板,L,19970326,,2000.0,BMG8919D1074,HKD
+00345.HK,HK,VITASOY INT'L,维他奶国际集团有限公司,Vitasoy International Holdings Ltd.,VITASOYINTL,主板,L,19940330,,2000.0,HK0345001611,HKD
+00347.HK,HK,鞍钢股份,鞍钢股份有限公司,Angang Steel Company Limited,AGGF,主板,L,19970724,,2000.0,CNE1000001V4,HKD
+00354.HK,HK,中国软件国际,中软国际有限公司,Chinasoft International Ltd.,ZGRJGJ,主板,L,20081229,,2000.0,KYG2110A1114,HKD
+00358.HK,HK,江西铜业股份,江西铜业股份有限公司,Jiangxi Copper Company Limited,JXTYGF,主板,L,19970612,,1000.0,CNE1000003K3,HKD
+00363.HK,HK,上海实业控股,上海实业控股有限公司,Shanghai Industrial Holdings Ltd.,SHSYKG,主板,L,19960530,,1000.0,HK0363006039,HKD
+00371.HK,HK,北控水务集团,北控水务集团有限公司,Beijing Enterprises Water Group Limited,BKSWJT,主板,L,19930419,,2000.0,BMG0957L1090,HKD
+00376.HK,HK,云锋金融,云锋金融集团有限公司,Yunfeng Financial Group Limited,YFJR,主板,L,19870717,,2000.0,HK0000091790,HKD
+00384.HK,HK,中国燃气,中国燃气控股有限公司,China Gas Holdings Ltd.,ZGRQ,主板,L,19951020,,200.0,BMG2109G1033,HKD
+00386.HK,HK,中国石油化工股份,中国石油化工股份有限公司,China Petroleum & Chemical Corporation,ZGSYHGGF,主板,L,20001019,,2000.0,CNE1000002Q2,HKD
+00388.HK,HK,香港交易所,香港交易及结算所有限公司,Hong Kong Exchanges and Clearing Ltd.,XGJYS,主板,L,20000627,,100.0,HK0388045442,HKD
+00390.HK,HK,中国中铁,中国中铁股份有限公司,China Railway Group Limited,ZGZT,主板,L,20071207,,1000.0,CNE1000007Z2,HKD
+00392.HK,HK,北京控股,北京控股有限公司,Beijing Enterprises Holdings Limited,BJKG,主板,L,19970529,,500.0,HK0392044647,HKD
+00425.HK,HK,敏实集团,敏实集团有限公司,Minth Group Ltd.,MSJT,主板,L,20051201,,100.0,KYG6145U1094,HKD
+00440.HK,HK,大新金融,大新金融集团有限公司,Dah Sing Financial Holdings Ltd.,DXJR,主板,L,19871105,,400.0,HK0440001847,HKD
+00460.HK,HK,四环医药,四环医药控股集团有限公司,Sihuan Pharmaceutical Holdings Group Ltd.,SHYY,主板,L,20101028,,1000.0,BMG8162K1137,HKD
+00467.HK,HK,联合能源集团,联合能源集团有限公司,United Energy Group Limited,LHNYJT,主板,L,19920408,,2000.0,BMG9231L1081,HKD
+00470.HK,HK,先导智能,无锡先导智能装备股份有限公司,"Wuxi Lead Intelligent Equipment Co., Ltd.",XDZN,主板,L,20260211,,100.0,CNE100007F98,HKD
+00489.HK,HK,东风集团股份,东风汽车集团股份有限公司,Dongfeng Motor Group Company Limited,DFJTGF,主板,D,20051207,20260319,2000.0,CNE100000312,HKD
+00501.HK,HK,豪威集团,豪威集成电路(集团)股份有限公司,"OmniVision Integrated Circuits Group, Inc.",HWJT,主板,L,20260112,,100.0,CNE100007DG1,HKD
+00506.HK,HK,中国食品,中国食品有限公司,China Foods Limited,ZGSP,主板,L,19881007,,2000.0,BMG2154F1095,HKD
+00512.HK,HK,远大医药,远大医药集团有限公司,Grand Pharmaceutical Group Limited,YDYY,主板,L,19951219,,500.0,BMG210A71016,HKD
+00522.HK,HK,ASMPT,ASMPT Limited,ASMPT Limited,ASMPT,主板,L,19890103,,100.0,KYG0535Q1331,HKD
+00525.HK,HK,广深铁路股份,广深铁路股份有限公司,Guangshen Railway Company Limited,GSTLGF,主板,L,19960514,,2000.0,CNE100000379,HKD
+00537.HK,HK,普源精电,普源精电科技股份有限公司,"RIGOL Technologies Co., Ltd.",PYJD,主板,L,20260709,,100.0,CNE100007RQ0,HKD
+00546.HK,HK,阜丰集团,阜丰集团有限公司,Fufeng Group Ltd.,FFJT,主板,L,20070208,,1000.0,KYG368441195,HKD
+00548.HK,HK,深圳高速公路股份,深圳高速公路集团股份有限公司,Shenzhen Expressway Corporation Limited,SZGSGLGF,主板,L,19970312,,2000.0,CNE100000478,HKD
+00551.HK,HK,裕元集团,裕元工业(集团)有限公司,Yue Yuen Industrial (Holdings) Limited,YYJT,主板,L,19920702,,500.0,BMG988031446,HKD
+00552.HK,HK,中国通信服务,中国通信服务股份有限公司,China Communications Services Corporation Ltd.,ZGTXFW,主板,L,20061208,,2000.0,CNE1000002G3,HKD
+00553.HK,HK,南京熊猫电子股份,南京熊猫电子股份有限公司,Nanjing Panda Electronics Company Limited,NJXMDZGF,主板,L,19960502,,2000.0,CNE1000003T4,HKD
+00558.HK,HK,力劲科技,力劲科技集团有限公司,L.K. Technology Holdings Limited,LJKJ,主板,L,20061016,,2500.0,KYG5548P1054,HKD
+00564.HK,HK,中创智领,中创智领(郑州)工业技术集团股份有限公司,ZCZL Industrial Technology Group Company Limited,ZCZL,主板,L,20121205,,200.0,CNE100001LY0,HKD
+00568.HK,HK,山东墨龙,山东墨龙石油机械股份有限公司,Shandong Molong Petroleum Machinery Company Limited,SDML,主板,L,20070207,,400.0,CNE1000001N1,HKD
+00570.HK,HK,中国中药,中国中药控股有限公司,"China Traditional Chinese Medicine Holdings Co., Ltd.",ZGZY,主板,L,19930407,,2000.0,HK0000056256,HKD
+00576.HK,HK,浙江沪杭甬,浙江沪杭甬高速公路股份有限公司,"Zhejiang Expressway Co., Ltd.",ZJHHY,主板,L,19970515,,2000.0,CNE1000004S4,HKD
+00586.HK,HK,海螺创业,中国海螺创业控股有限公司,China Conch Venture Holdings Limited,HLCY,主板,L,20131219,,500.0,KYG2116J1085,HKD
+00588.HK,HK,北京北辰实业股份,北京北辰实业股份有限公司,Beijing North Star Company Limited,BJBCSYGF,主板,L,19970514,,2000.0,CNE100000262,HKD
+00590.HK,HK,六福集团,六福集团(国际)有限公司,Luk Fook Holdings (International) Ltd.,LFJT,主板,L,19970506,,1000.0,BMG5695X1258,HKD
+00598.HK,HK,中国外运,中国外运股份有限公司,Sinotrans Limited,ZGWY,主板,L,20030213,,1000.0,CNE1000004F1,HKD
+00600.HK,HK,爱芯元智,爱芯元智半导体股份有限公司,"Axera Semiconductor Co., Ltd.",AXYZ,主板,L,20260210,,100.0,CNE100007FD3,HKD
+00604.HK,HK,深圳控股,深圳控股有限公司,Shenzhen Investment Limited,SZKG,主板,L,19970307,,2000.0,HK0604011236,HKD
+00631.HK,HK,三一国际,三一重装国际控股有限公司,"Sany Heavy Equipment International Holdings Co., Ltd.",SYGJ,主板,L,20091125,,1000.0,KYG781631059,HKD
+00636.HK,HK,KLN,KLN Logistics Group Limited,KLN Logistics Group Limited,KLN,主板,L,20131219,,500.0,BMG524181036,HKD
+00638.HK,HK,广和通,深圳市广和通无线股份有限公司,Fibocom Wireless Inc.,GHT,主板,L,20251022,,200.0,CNE1000075R6,HKD
+00639.HK,HK,首钢资源,首钢福山资源集团有限公司,Shougang Fushan Resources Group Limited,SGZY,主板,L,19901002,,2000.0,HK0639031506,HKD
+00656.HK,HK,复星国际,复星国际有限公司,Fosun International Limited,FXGJ,主板,L,20070716,,500.0,HK0656038673,HKD
+00659.HK,HK,周大福创建,周大福创建有限公司,CTF Services Limited,ZDFCJ,主板,L,19970425,,1000.0,BMG668971101,HKD
+00666.HK,HK,瑞浦兰钧,瑞浦兰钧能源股份有限公司,"Rept Battero Energy Co., Ltd.",RPLJ,主板,L,20231218,,200.0,CNE1000069Z2,HKD
+00667.HK,HK,中国东方教育,中国东方教育控股有限公司,China East Education Holdings Limited,ZGDFJY,主板,L,20190612,,500.0,KYG2120T1004,HKD
+00668.HK,HK,安克创新,安克创新科技股份有限公司,"Anker Innovations Technology Co., Ltd.",AKCX,主板,L,20260702,,100.0,CNE100007QJ7,HKD
+00669.HK,HK,创科实业(一百),创科实业有限公司,Techtronic Industries Co. Ltd.,CKSYYB,主板,L,19901217,,100.0,HK0669013440,HKD
+00670.HK,HK,中国东方航空股份,中国东方航空股份有限公司,China Eastern Airlines Corporation Limited,ZGDFHKGF,主板,L,19970205,,2000.0,CNE1000002K5,HKD
+00683.HK,HK,嘉里建设,嘉里建设有限公司,Kerry Properties Limited,JLJS,主板,L,19960805,,500.0,BMG524401079,HKD
+00688.HK,HK,中国海外发展,中国海外发展有限公司,China Overseas Land & Investment Ltd.,ZGHWFZ,主板,L,19920820,,500.0,HK0688002218,HKD
+00694.HK,HK,北京首都机场股份,北京首都国际机场股份有限公司,Beijing Capital International Airport Company Limited,BJSDJCGF,主板,L,20000201,,2000.0,CNE100000221,HKD
+00696.HK,HK,中国民航信息网络,中国民航信息网络股份有限公司,Travelsky Technology Limited,ZGMHXXWL,主板,L,20010207,,1000.0,CNE1000004J3,HKD
+00697.HK,HK,首程控股,首程控股有限公司,Shoucheng Holdings Limited,SCKG,主板,L,19910430,,2000.0,HK0000592854,HKD
+00699.HK,HK,均胜电子,宁波均胜电子股份有限公司,Ningbo Joyson Electronic Corp.,JSDZ,主板,L,20251106,,500.0,CNE1000076L7,HKD
+00700.HK,HK,腾讯控股,腾讯控股有限公司,Tencent Holdings Ltd.,TXKG,主板,L,20040616,,100.0,KYG875721634,HKD
+00710.HK,HK,京东方精电,京东方精电有限公司,BOE Varitronix Limited,JDFJD,主板,L,19910701,,1000.0,BMG1223L1054,HKD
+00719.HK,HK,山东新华制药股份,山东新华制药股份有限公司,Shandong Xinhua Pharmaceutical Company Limited,SDXHZYGF,主板,L,19961231,,2000.0,CNE100000411,HKD
+00728.HK,HK,中国电信,中国电信股份有限公司,China Telecom Corporation Limited,ZGDX,主板,L,20021115,,2000.0,CNE1000002V2,HKD
+00751.HK,HK,创维集团,创维集团有限公司,Skyworth Group Limited,CWJT,主板,L,20000407,,2000.0,BMG8181C1001,HKD
+00753.HK,HK,中国国航,中国国际航空股份有限公司,Air China Limited,ZGGH,主板,L,20041215,,2000.0,CNE1000001S0,HKD
+00754.HK,HK,合生创展集团,合生创展集团有限公司,Hopson Development Holdings Limited,HSCZJT,主板,L,19980527,,100.0,BMG4600H1198,HKD
+00762.HK,HK,中国联通,中国联合网络通信(香港)股份有限公司,China Unicom (Hong Kong) Limited,ZGLT,主板,L,20000622,,2000.0,HK0000049939,HKD
+00763.HK,HK,中兴通讯,中兴通讯股份有限公司,ZTE Corporation,ZXTX,主板,L,20041209,,200.0,CNE1000004Y2,HKD
+00772.HK,HK,阅文集团,阅文集团,China Literature Limited,YWJT,主板,L,20171108,,200.0,KYG2121R1039,HKD
+00777.HK,HK,网龙,网龙网络控股有限公司,NetDragon Websoft Holdings Limited,WL,主板,L,20080624,,500.0,KYG6427W1042,HKD
+00780.HK,HK,同程旅行,同程旅行控股有限公司,Tongcheng Travel Holdings Limited,TCLX,主板,L,20181126,,400.0,KYG8918W1069,HKD
+00788.HK,HK,中国铁塔,中国铁塔股份有限公司,China Tower Corporation Limited,ZGTT,主板,L,20180808,,500.0,CNE100006V65,HKD
+00800.HK,HK,文远知行-W,文远知行,WeRide Inc.,WYZXW,主板,L,20251106,,100.0,KYG9560F1028,HKD
+00811.HK,HK,新华文轩,新华文轩出版传媒股份有限公司,"Xinhua Winshare Publishing and Media Co., Ltd.",XHWX,主板,L,20070530,,1000.0,CNE1000004B0,HKD
+00817.HK,HK,中国金茂,中国金茂控股集团有限公司,China Jinmao Holdings Group Limited,ZGJM,主板,L,20070817,,2000.0,HK0817039453,HKD
+00819.HK,HK,天能动力,天能动力国际有限公司,Tianneng Power International Ltd.,TNDL,主板,L,20070611,,2000.0,KYG8655K1094,HKD
+00826.HK,HK,天工国际,天工国际有限公司,Tiangong International Company Limited,TGGJ,主板,L,20070726,,2000.0,KYG888311134,HKD
+00836.HK,HK,华润电力,华润电力控股有限公司,China Resources Power Holdings Company Limited,HRDL,主板,L,20031112,,2000.0,HK0836012952,HKD
+00839.HK,HK,中教控股,中国教育集团控股有限公司,China Education Group Holdings Limited,ZJKG,主板,L,20171215,,1000.0,KYG2163M1033,HKD
+00853.HK,HK,微创医疗,微创医疗科学有限公司,MicroPort Scientific Corporation,WCYL,主板,L,20100924,,100.0,KYG608371046,HKD
+00855.HK,HK,中国水务,中国水务集团有限公司,China Water Affairs Group Limited,ZGSW,主板,L,19991011,,2000.0,BMG210901242,HKD
+00856.HK,HK,伟仕佳杰,伟仕佳杰控股有限公司,VSTECS Holdings Limited,WSJJ,主板,L,20020509,,2000.0,KYG9400C1116,HKD
+00857.HK,HK,中国石油股份,中国石油天然气股份有限公司,Petrochina Company Limited,ZGSYGF,主板,L,20000407,,2000.0,CNE1000003W8,HKD
+00861.HK,HK,神州控股,神州数码控股有限公司,Digital China Holdings Limited,SZKG,主板,L,20010601,,1000.0,BMG2759B1072,HKD
+00867.HK,HK,康哲药业,康哲药业控股有限公司,China Medical System Holdings Limited,KZYY,主板,L,20100928,,1000.0,KYG211081248,HKD
+00868.HK,HK,信义玻璃,信义玻璃控股有限公司,Xinyi Glass Holdings Ltd.,XYBL,主板,L,20050203,,1000.0,KYG9828G1082,HKD
+00874.HK,HK,白云山,广州白云山医药集团股份有限公司,Guangzhou Baiyunshan Pharmaceutical Holdings Company Limited,BYS,主板,L,19971030,,2000.0,CNE100000387,HKD
+00880.HK,HK,澳博控股,澳门博彩控股有限公司,SJM Holdings Limited,ABKG,主板,L,20080716,,1000.0,HK0880043028,HKD
+00881.HK,HK,中升控股,中升集团控股有限公司,Zhongsheng Group Holdings Limited,ZSKG,主板,L,20100326,,500.0,KYG9894K1085,HKD
+00883.HK,HK,中国海洋石油,中国海洋石油有限公司,CNOOC Limited,ZGHYSY,主板,L,20010228,,1000.0,HK0883013259,HKD
+00895.HK,HK,东江环保,东江环保股份有限公司,Dongjiang Environmental Company Limited,DJHB,主板,L,20100928,,200.0,CNE1000001B6,HKD
+00901.HK,HK,华曦达,深圳市华曦达科技股份有限公司,"Shenzhen SDMC Technology Co., Ltd.",HXD,主板,L,20260527,,100.0,CNE100007KL6,HKD
+00902.HK,HK,华能国际电力股份,华能国际电力股份有限公司,"Huaneng Power International,Inc.",HNGJDLGF,主板,L,19980121,,2000.0,CNE1000006Z4,HKD
+00909.HK,HK,明源云,明源云集团控股有限公司,Ming Yuan Cloud Group Holdings Limited,MYY,主板,L,20200925,,1000.0,KYG6142R1092,HKD
+00914.HK,HK,海螺水泥,安徽海螺水泥股份有限公司,Anhui Conch Cement Company Limited,HLSN,主板,L,19971021,,500.0,CNE1000001W2,HKD
+00916.HK,HK,龙源电力,龙源电力集团股份有限公司,China Longyuan Power Group Corporation Limited,LYDL,主板,L,20091210,,1000.0,CNE100000HD4,HKD
+00917.HK,HK,趣致集团,趣致集团,Qunabox Group Limited,QZJT,主板,L,20240527,,100.0,KYG7388C1033,HKD
+00921.HK,HK,海信家电,海信家电集团股份有限公司,"Hisense Home Appliances Group Co., Ltd.",HXJD,主板,L,19960723,,1000.0,CNE100000353,HKD
+00934.HK,HK,中石化冠德,中石化冠德控股有限公司,Sinopec Kantons Holdings Limited,ZSHGD,主板,L,19990625,,2000.0,BMG8165U1009,HKD
+00939.HK,HK,建设银行,中国建设银行股份有限公司,China Construction Bank Corporation,JSYH,主板,L,20051027,,1000.0,CNE1000002H1,HKD
+00941.HK,HK,中国移动,中国移动有限公司,China Mobile Limited,ZGYD,主板,L,19971023,,500.0,HK0941009539,HKD
+00956.HK,HK,新天绿色能源,新天绿色能源股份有限公司,China Suntien Green Energy Corporation Limited,XTLSNY,主板,L,20101013,,1000.0,CNE100000TW9,HKD
+00960.HK,HK,龙湖集团,龙湖集团控股有限公司,Longfor Group Holdings Limited,LHJT,主板,L,20091119,,500.0,KYG5635P1090,HKD
+00966.HK,HK,中国太平,中国太平保险控股有限公司,China Taiping Insurance Holdings Company Limited,ZGTP,主板,L,20000629,,200.0,HK0000055878,HKD
+00968.HK,HK,信义光能,信义光能控股有限公司,Xinyi Solar Holdings Limited,XYGN,主板,L,20131212,,2000.0,KYG9829N1025,HKD
+00975.HK,HK,MONGOL MINING,Mongolian Mining Corporation,Mongolian Mining Corporation,MONGOLMINING,主板,L,20101013,,3000.0,KYG6264V1361,HKD
+00981.HK,HK,中芯国际,中芯国际集成电路制造有限公司,Semiconductor Manufacturing International Corporation,ZXGJ,主板,L,20040318,,500.0,KYG8020E1199,HKD
+00990.HK,HK,至源控股,至源控股有限公司,Deep Source Holdings Limited,ZYKG,主板,L,19940125,,10000.0,BMG8800F1876,HKD
+00991.HK,HK,大唐发电,大唐国际发电股份有限公司,"Datang International Power Generation Co., Ltd.",DTFD,主板,L,19970321,,2000.0,CNE1000002Z3,HKD
+00992.HK,HK,联想集团,联想集团有限公司,Lenovo Group Limited,LXJT,主板,L,19940214,,2000.0,HK0992009065,HKD
+00995.HK,HK,安徽皖通高速公路,安徽皖通高速公路股份有限公司,Anhui Expressway Company Limited,AHWTGSGL,主板,L,19961113,,2000.0,CNE1000001X0,HKD
+00998.HK,HK,中信银行,中信银行股份有限公司,China CITIC Bank Corporation Limited,ZXYH,主板,L,20070427,,1000.0,CNE1000001Q4,HKD
+00999.HK,HK,小菜园,小菜园国际控股有限公司,Xiaocaiyuan International Holding Ltd.,XCY,主板,L,20241220,,800.0,KYG9833J1058,HKD
+01021.HK,HK,华沿机器人,广东华沿机器人股份有限公司,"Guangdong Huayan Robotics Co., Ltd.",HYJQR,主板,L,20260330,,200.0,CNE100007JB9,HKD
+01024.HK,HK,快手-W,快手科技,Kuaishou Technology,KSW,主板,L,20210205,,100.0,KYG532631028,HKD
+01030.HK,HK,新城发展,新城发展控股有限公司,Seazen Group Limited,XCFZ,主板,L,20121129,,2000.0,KYG7956A1094,HKD
+01033.HK,HK,中石化油服,中石化石油工程技术服务股份有限公司,Sinopec Oilfield Service Corporation,ZSHYF,主板,L,19940329,,2000.0,CNE1000004D6,HKD
+01038.HK,HK,长江基建集团,长江基建集团有限公司,CK Infrastructure Holdings Limited,CJJJJT,主板,L,19960717,,500.0,BMG2178K1009,HKD
+01044.HK,HK,恒安国际,恒安国际集团有限公司,Hengan International Group Company Limited,HAGJ,主板,L,19981208,,500.0,KYG4402L1510,HKD
+01052.HK,HK,越秀交通基建,越秀交通基建有限公司,Yuexiu Transport Infrastructure Limited,YXJTJJ,主板,L,19970130,,2000.0,BMG9880L1028,HKD
+01053.HK,HK,重庆钢铁股份,重庆钢铁股份有限公司,Chongqing Iron & Steel Company Limited,CQGTGF,主板,L,19971017,,2000.0,CNE1000002W0,HKD
+01055.HK,HK,中国南方航空股份,中国南方航空股份有限公司,China Southern Airlines Company Limited,ZGNFHKGF,主板,L,19970731,,2000.0,CNE1000002T6,HKD
+01057.HK,HK,浙江世宝,浙江世宝股份有限公司,Zhejiang Shibao Company Limited,ZJSB,主板,L,20110309,,2000.0,CNE1000004W6,HKD
+01060.HK,HK,大麦娱乐,大麦娱乐控股有限公司,Damai Entertainment Holdings Limited,DMYL,主板,L,19940512,,10000.0,BMG0171W1055,HKD
+01065.HK,HK,天津创业环保股份,天津创业环保集团股份有限公司,Tianjin Capital Environmental Protection Group Company Limited,TJCYHBGF,主板,L,19940517,,2000.0,CNE1000004G9,HKD
+01066.HK,HK,威高股份,山东威高集团医用高分子制品股份有限公司,Shandong Weigao Group Medical Polymer Company Limited,WGGF,主板,L,20100729,,400.0,CNE100000171,HKD
+01070.HK,HK,TCL电子,TCL电子控股有限公司,TCL Electronics Holdings Limited,TCLDZ,主板,L,19991126,,1000.0,KYG8701T1388,HKD
+01071.HK,HK,华电国际电力股份,华电国际电力股份有限公司,Huadian Power International Corporation Limited,HDGJDLGF,主板,L,19990630,,2000.0,CNE1000003D8,HKD
+01072.HK,HK,东方电气,东方电气股份有限公司,Dongfang Electric Corporation Limited,DFDQ,主板,L,19940606,,200.0,CNE100000304,HKD
+01081.HK,HK,大金重工,大金重工股份有限公司,"Dajin Heavy Industry Co., Ltd.",DJZG,主板,L,20260605,,100.0,CNE100007ND7,HKD
+01083.HK,HK,港华智慧能源,港华智慧能源有限公司,Towngas Smart Energy Company Limited,GHZHNY,主板,L,20051208,,1000.0,KYG8972T1067,HKD
+01088.HK,HK,中国神华,中国神华能源股份有限公司,China Shenhua Energy Company Limited,ZGSH,主板,L,20050615,,500.0,CNE1000002R0,HKD
+01093.HK,HK,石药集团,石药集团有限公司,CSPC Pharmaceutical Group Limited,SYJT,主板,L,19940621,,2000.0,HK1093012172,HKD
+01099.HK,HK,国药控股,国药控股股份有限公司,"Sinopharm Group Co., Ltd.",GYKG,主板,L,20090923,,400.0,CNE100000FN7,HKD
+01108.HK,HK,凯盛新能,凯盛新能源股份有限公司,Triumph New Energy Company Limited,KSXN,主板,L,19940708,,2000.0,CNE1000003Q0,HKD
+01109.HK,HK,华润置地,华润置地有限公司,China Resources Land Limited,HRZD,主板,L,19961108,,500.0,KYG2108Y1052,HKD
+01112.HK,HK,H&H国际控股,健合(H&H)国际控股有限公司,Health and Happiness (H&H) International Holdings Limited,HHGJKG,主板,L,20101217,,500.0,KYG4387E1070,HKD
+01113.HK,HK,长实集团,长江实业集团有限公司,CK Asset Holdings Limited,CSJT,主板,L,20150603,,500.0,KYG2177B1014,HKD
+01114.HK,HK,BRILLIANCE CHI,华晨中国汽车控股有限公司,Brilliance China Automotive Holdings Limited,BRILLIANCECHI,主板,L,19991022,,2000.0,BMG1368B1028,HKD
+01117.HK,HK,现代牧业,中国现代牧业控股有限公司,China Modern Dairy Holdings Ltd.,XDMY,主板,L,20101126,,1000.0,KYG215791008,HKD
+01128.HK,HK,永利澳门,永利澳门有限公司,"Wynn Macau,Limited",YLAM,主板,L,20091009,,400.0,KYG981491007,HKD
+01133.HK,HK,哈尔滨电气,哈尔滨电气股份有限公司,Harbin Electric Company Limited,HEBDQ,主板,L,19941216,,2000.0,CNE1000003C0,HKD
+01138.HK,HK,中远海能,中远海运能源运输股份有限公司,"COSCO SHIPPING Energy Transportation Co., Ltd.",ZYHN,主板,L,19941111,,2000.0,CNE1000002S8,HKD
+01157.HK,HK,中联重科,中联重科股份有限公司,"Zoomlion Heavy Industry Science and Technology Co., Ltd.",ZLZK,主板,L,20101223,,200.0,CNE100000X85,HKD
+01164.HK,HK,中广核矿业,中广核矿业有限公司,CGN Mining Company Limited,ZGHKY,主板,L,20030804,,5000.0,KYG2029E1052,HKD
+01171.HK,HK,兖矿能源,兖矿能源集团股份有限公司,Yankuang Energy Group Company Limited,YKNY,主板,L,19980401,,2000.0,CNE1000004Q8,HKD
+01177.HK,HK,中国生物制药,中国生物制药有限公司,Sino Biopharmaceutical Ltd.,ZGSWZY,主板,L,20031208,,1000.0,KYG8167W1380,HKD
+01179.HK,HK,华住集团-S,华住集团有限公司,H World Group Limited,HZJTS,主板,L,20200922,,100.0,KYG465871120,HKD
+01186.HK,HK,中国铁建,中国铁建股份有限公司,China Railway Construction Corporation Limited,ZGTJ,主板,L,20080313,,500.0,CNE100000981,HKD
+01187.HK,HK,可孚医疗,可孚医疗科技股份有限公司,"Cofoe Medical Technology Co., Ltd.",KFYL,主板,L,20260506,,100.0,CNE100007KH4,HKD
+01191.HK,HK,海光芯正,北京海光芯正科技股份有限公司,"Crealights Technology Co., Ltd.",HGXZ,主板,L,20260629,,50.0,CNE100007QB4,HKD
+01193.HK,HK,华润燃气,华润燃气控股有限公司,China Resources Gas Group Limited,HRRQ,主板,L,19941107,,100.0,BMG2113B1081,HKD
+01196.HK,HK,伟禄科技股份-新,伟禄科技股份有限公司,Realord Technology Company Limited,WLKJGFX,主板,L,19970120,,1000.0,BMG7403L1384,HKD
+01199.HK,HK,中远海运港口,中远海运港口有限公司,COSCO SHIPPING Ports Limited,ZYHYGK,主板,L,19941219,,2000.0,BMG2442N1048,HKD
+01208.HK,HK,五矿资源,五矿资源有限公司,MMG Limited,WKZY,主板,L,19941215,,4000.0,HK1208013172,HKD
+01209.HK,HK,华润万象生活,华润万象生活有限公司,China Resources Mixc Lifestyle Services Limited,HRWXSH,主板,L,20201209,,200.0,KYG2122G1064,HKD
+01211.HK,HK,比亚迪股份,比亚迪股份有限公司,BYD Company Limited,BYDGF,主板,L,20020731,,100.0,CNE100000296,HKD
+01236.HK,HK,乐动机器人,深圳乐动机器人股份有限公司,"Shenzhen Ldrobot Co., Ltd",LDJQR,主板,L,20260511,,200.0,CNE100007LF6,HKD
+01258.HK,HK,中国有色矿业,中国有色矿业有限公司,China Nonferrous Mining Corporation Limited,ZGYSKY,主板,L,20120629,,1000.0,HK0000112026,HKD
+01268.HK,HK,美东汽车,中国美东汽车控股有限公司,China MeiDong Auto Holdings Limited,MDQC,主板,L,20131205,,2000.0,KYG211921021,HKD
+01274.HK,HK,知行科技,知行汽车科技(苏州)股份有限公司,"iMotion Automotive Technology (Suzhou) Co., Ltd.",ZXKJ,主板,L,20231220,,100.0,CNE100006855,HKD
+01276.HK,HK,恒瑞医药,江苏恒瑞医药股份有限公司,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.",HRYY,主板,L,20250523,,200.0,CNE100006XS6,HKD
+01277.HK,HK,力量发展,力量发展集团有限公司,Kinetic Development Group Limited,LLFZ,主板,L,20120323,,2000.0,KYG525931039,HKD
+01286.HK,HK,鹰普精密,鹰普精密工业有限公司,Impro Precision Industries Limited,YPJM,主板,L,20190628,,1000.0,KYG4723A1085,HKD
+01288.HK,HK,农业银行,中国农业银行股份有限公司,Agricultural Bank of China Limited,NYYH,主板,L,20100716,,1000.0,CNE100000Q43,HKD
+01299.HK,HK,友邦保险,友邦保险控股有限公司,AIA Group Limited,YBBX,主板,L,20101029,,200.0,HK0000069689,HKD
+01302.HK,HK,先健科技,先健科技公司,LifeTech Scientific Corporation,XJKJ,主板,L,20131106,,2000.0,KYG548721177,HKD
+01304.HK,HK,FORTIOR,峰岹科技(深圳)股份有限公司,"Fortior Technology (Shenzhen) Co., Ltd.",FORTIOR,主板,L,20250709,,100.0,CNE1000070G0,HKD
+01308.HK,HK,海丰国际,海丰国际控股有限公司,SITC International Holdings Company Limited,HFGJ,主板,L,20101006,,1000.0,KYG8187G1055,HKD
+01310.HK,HK,香港宽频,香港宽频有限公司,HKBN Ltd.,XGKP,主板,L,20150312,,500.0,KYG451581055,HKD
+01313.HK,HK,华润建材科技,华润建材科技控股有限公司,China Resources Building Materials Technology Holdings Limited,HRJCKJ,主板,L,20091006,,2000.0,KYG2113L1068,HKD
+01316.HK,HK,耐世特,耐世特汽车系统集团有限公司,Nexteer Automotive Group Limited,NST,主板,L,20131007,,1000.0,KYG6501M1050,HKD
+01318.HK,HK,毛戈平,毛戈平化妆品股份有限公司,"Mao Geping Cosmetics Co., Ltd.",MGP,主板,L,20241210,,100.0,CNE100006PM5,HKD
+01330.HK,HK,绿色动力环保,绿色动力环保集团股份有限公司,"Dynagreen Environmental Protection Group Co., Ltd.",LSDLHB,主板,L,20140619,,1000.0,CNE100001SH0,HKD
+01333.HK,HK,博雷顿,博雷顿科技股份公司,"Breton Technology Co., Ltd.",BLD,主板,L,20250507,,200.0,CNE100006WR0,HKD
+01336.HK,HK,新华保险,新华人寿保险股份有限公司,New China Life Insurance Company Ltd.,XHBX,主板,L,20111215,,100.0,CNE100001922,HKD
+01339.HK,HK,中国人民保险集团,中国人民保险集团股份有限公司,The People's Insurance Company (Group) of China Limited,ZGRMBXJT,主板,L,20121207,,1000.0,CNE100001MK7,HKD
+01341.HK,HK,昊天国际建投,昊天国际建设投资集团有限公司,Hao Tian International Construction Investment Group Limited,HTGJJT,主板,L,20151210,,8000.0,KYG4289V1086,HKD
+01347.HK,HK,华虹宏力,华虹宏力半导体有限公司,Hua Hong Grace Semiconductor Limited,HHHL,主板,L,20141015,,1000.0,HK0000218211,HKD
+01349.HK,HK,复旦张江,上海复旦张江生物医药股份有限公司,"Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",FDZJ,主板,L,20131216,,1000.0,CNE1000000W4,HKD
+01357.HK,HK,美图公司,美图公司,"Meitu, Inc.",MTGS,主板,L,20161215,,500.0,KYG5966D1051,HKD
+01359.HK,HK,中国信达,中国信达资产管理股份有限公司,"China Cinda Asset Management Co., Ltd.",ZGXD,主板,L,20131212,,1000.0,CNE100001QS1,HKD
+01361.HK,HK,361度,361度国际有限公司,361 Degrees International Limited,361D,主板,L,20090630,,1000.0,KYG884931042,HKD
+01364.HK,HK,古茗,古茗控股有限公司,Guming Holdings Limited,GM,主板,L,20250212,,400.0,KYG4212T1058,HKD
+01368.HK,HK,特步国际,特步国际控股有限公司,Xtep International Holdings Limited,TBGJ,主板,L,20080603,,500.0,KYG982771092,HKD
+01375.HK,HK,中州证券,中原证券股份有限公司,"Central China Securities Co., Ltd.",ZZZQ,主板,L,20140625,,1000.0,CNE100001SS7,HKD
+01377.HK,HK,鼎泰高科,广东鼎泰高科技术股份有限公司,"Guangdong Dtech Technology Co., Ltd.",DTGK,主板,L,20260709,,100.0,CNE100007RR8,HKD
+01378.HK,HK,中国宏桥,中国宏桥集团有限公司,China Hongqiao Group Limited,ZGHQ,主板,L,20110324,,500.0,KYG211501005,HKD
+01384.HK,HK,滴普科技,滴普科技股份有限公司,"Deepexi Technology Co., Ltd.",DPKJ,主板,L,20251028,,200.0,CNE1000076K9,HKD
+01385.HK,HK,上海复旦,上海复旦微电子集团股份有限公司,Shanghai Fudan Microelectronics Group Company Limited,SHFD,主板,L,20140108,,1000.0,CNE100000510,HKD
+01392.HK,HK,海清智元,深圳海清智元科技股份有限公司,"Shenzhen HQVT Technology Co., Ltd.",HQZY,主板,L,20260622,,500.0,CNE100007Q46,HKD
+01398.HK,HK,工商银行,中国工商银行股份有限公司,Industrial and Commercial Bank of China Limited,GSYH,主板,L,20061027,,1000.0,CNE1000003G1,HKD
+01405.HK,HK,达势股份,达势股份有限公司,DPC Dash Ltd,DSGF,主板,L,20230328,,100.0,VGG2R04S1048,HKD
+01415.HK,HK,高伟电子,高伟电子控股有限公司,Cowell e Holdings Inc.,GWDZ,主板,L,20150331,,1000.0,KYG248141163,HKD
+01428.HK,HK,耀才证券金融,耀才证券金融集团有限公司,Bright Smart Securities & Commodities Group Limited,YCZQJR,主板,L,20100825,,2000.0,KYG1644A1004,HKD
+01440.HK,HK,应星控股,应星控股集团有限公司,STAR SHINE HOLDINGS GROUP LIMITED,YXKG,主板,L,20210113,,2500.0,KYG2751J1085,HKD
+01448.HK,HK,福寿园,福寿园国际集团有限公司,Fu Shou Yuan International Group Limited,FSY,主板,L,20131219,,1000.0,KYG371091086,HKD
+01456.HK,HK,国联民生,国联民生证券股份有限公司,Guolian Minsheng Securities Company Limited,GLMS,主板,L,20150706,,500.0,CNE100002003,HKD
+01458.HK,HK,周黑鸭,周黑鸭国际控股有限公司,Zhou Hei Ya International Holdings Company Limited,ZHY,主板,L,20161111,,500.0,KYG989761062,HKD
+01475.HK,HK,日清食品,日清食品有限公司,Nissin Foods Company Limited,RQSP,主板,L,20171211,,1000.0,HK0000376142,HKD
+01477.HK,HK,欧康维视生物-B,欧康维视生物,Ocumension Therapeutics,OKWSSWB,主板,L,20200710,,500.0,KYG674111011,HKD
+01478.HK,HK,丘钛科技,丘钛科技(集团)有限公司,"Q Technology (Group) Co., Ltd.",QTKJ,主板,L,20141202,,1000.0,KYG7306T1058,HKD
+01511.HK,HK,驭势科技,驭势科技(北京)股份有限公司,"UISEE Technologies (Beijing) Co., Ltd.",YSKJ,主板,L,20260520,,50.0,CNE100007LH2,HKD
+01513.HK,HK,丽珠医药,丽珠医药集团股份有限公司,Livzon Pharmaceutical Group Inc.,LZYY,主板,L,20140116,,100.0,CNE100001QV5,HKD
+01515.HK,HK,华润医疗,华润医疗控股有限公司,China Resources Medical Holdings Company Limited,HRYL,主板,L,20131129,,500.0,KYG2133W1087,HKD
+01516.HK,HK,融创服务,融创服务控股有限公司,Sunac Services Holdings Limited,RCFW,主板,L,20201119,,1000.0,KYG8569B1041,HKD
+01519.HK,HK,极兔速递-W,极兔速递环球有限公司,J&T Global Express Limited,JTSDW,主板,L,20231027,,200.0,KYG4990A1040,HKD
+01528.HK,HK,红星美凯龙,红星美凯龙家居集团股份有限公司,Red Star Macalline Group Corporation Ltd.,HXMKL,主板,L,20150626,,200.0,CNE100001ZS2,HKD
+01530.HK,HK,三生制药,三生制药,3SBio Inc.,SSZY,主板,L,20150611,,500.0,KYG8875G1029,HKD
+01541.HK,HK,宜明昂科-B,宜明昂科生物医药技术(上海)股份有限公司,ImmuneOnco Biopharmaceuticals (Shanghai) Inc.,YMAKB,主板,L,20230905,,200.0,CNE100006624,HKD
+01548.HK,HK,金斯瑞生物科技,金斯瑞生物科技股份有限公司,Genscript Biotech Corporation,JSRSWKJ,主板,L,20151230,,2000.0,KYG3825B1059,HKD
+01558.HK,HK,东阳光长江药业,宜昌东阳光长江药业股份有限公司,"YiChang HEC ChangJiang Pharmaceutical Co., Ltd.",DYGCJYY,主板,D,20151229,20250806,200.0,CNE1000023R6,HKD
+01579.HK,HK,颐海国际,颐海国际控股有限公司,Yihai International Holding Ltd.,YHGJ,主板,L,20160713,,1000.0,KYG984191075,HKD
+01585.HK,HK,雅迪控股,雅迪集团控股有限公司,Yadea Group Holdings Ltd.,YDKG,主板,L,20160519,,2000.0,KYG9830F1063,HKD
+01609.HK,HK,天星医疗,北京天星医疗股份有限公司,"Star Sports Medicine Co., Ltd.",TXYL,主板,L,20260505,,50.0,CNE100007KK8,HKD
+01610.HK,HK,中粮家佳康,中粮家佳康食品有限公司,COFCO Joycome Foods Limited,ZLJJK,主板,L,20161101,,1000.0,KYG226921008,HKD
+01618.HK,HK,中国中冶,中国冶金科工股份有限公司,Metallurgical Corporation of China Ltd.,ZGZY,主板,L,20090924,,1000.0,CNE100000FF3,HKD
+01635.HK,HK,大众公用,上海大众公用事业(集团)股份有限公司,"Shanghai Dazhong Public Utilities (Group) Co., Ltd.",DZGY,主板,L,20161205,,1000.0,CNE100002B48,HKD
+01651.HK,HK,津上机床中国,津上精密机床(中国)有限公司,Precision Tsugami (China) Corporation Limited,JSJCZG,主板,L,20170925,,500.0,KYG7215M1006,HKD
+01658.HK,HK,邮储银行,中国邮政储蓄银行股份有限公司,"Postal Savings Bank of China Co., Ltd.",YCYH,主板,L,20160928,,1000.0,CNE1000029W3,HKD
+01672.HK,HK,歌礼制药-B,歌礼制药有限公司,Ascletis Pharma Inc.,GLZYB,主板,L,20180801,,1000.0,KYG0520K1094,HKD
+01675.HK,HK,亚信科技,亚信科技控股有限公司,AsiaInfo Technologies Limited,YXKJ,主板,L,20181219,,400.0,VGG0542G1028,HKD
+01681.HK,HK,康臣药业,康臣药业集团有限公司,Consun Pharmaceutical Group Limited,KCYY,主板,L,20131219,,1000.0,KYG2524A1031,HKD
+01686.HK,HK,新意网集团,新意网集团有限公司,Sunevision Holdings Ltd.,XYWJT,主板,L,20180122,,1000.0,KYG857001054,HKD
+01688.HK,HK,领益智造,广东领益智造股份有限公司,Lingyi Itech (Guangdong) Company,LYZZ,主板,L,20260626,,660.0,CNE100007QH1,HKD
+01691.HK,HK,JS环球生活,JS环球生活有限公司,JS Global Lifestyle Company Limited,JSHQSH,主板,L,20191218,,500.0,KYG2S85A1045,HKD
+01698.HK,HK,腾讯音乐-SW,腾讯音乐娱乐集团,Tencent Music Entertainment Group,TXYYSW,主板,L,20220921,,100.0,KYG875771134,HKD
+01709.HK,HK,德林控股,德林控股集团有限公司,DL Holdings Group Limited,DLKG,主板,L,20170927,,1000.0,KYG3166D1088,HKD
+01729.HK,HK,汇聚科技,汇聚科技有限公司,Time Interconnect Technology Limited,HJKJ,主板,L,20180213,,1000.0,KYG8879R1048,HKD
+01735.HK,HK,中环新能源,中环新能源控股集团有限公司,Central New Energy Holding Group Limited,ZHXNY,主板,L,20180329,,1000.0,KYG2006G1313,HKD
+01766.HK,HK,中国中车,中国中车股份有限公司,CRRC Corporation Limited,ZGZC,主板,L,20080821,,1000.0,CNE100000BG0,HKD
+01768.HK,HK,鸣鸣很忙,湖南鸣鸣很忙商业连锁股份有限公司,"Busy Ming Group Co., Ltd.",MMHM,主板,L,20260128,,100.0,CNE100007DZ1,HKD
+01772.HK,HK,赣锋锂业,江西赣锋锂业集团股份有限公司,"Ganfeng Lithium Group Co., Ltd.",GFLY,主板,L,20181011,,200.0,CNE1000031W9,HKD
+01773.HK,HK,天立国际控股,天立国际控股有限公司,Tianli International Holdings Limited,TLGJKG,主板,L,20180712,,1000.0,KYG888461038,HKD
+01776.HK,HK,广发证券,广发证券股份有限公司,"GF Securities Co., Ltd.",GFZQ,主板,L,20150410,,200.0,CNE100001TQ9,HKD
+01779.HK,HK,天辰生物-B,天辰生物医药(苏州)股份有限公司,"Longbio Pharma (Suzhou) Co., Ltd.",TCSWB,主板,L,20260605,,50.0,CNE100007NF2,HKD
+01783.HK,HK,晋景新能,晋景新能控股有限公司,Envision Greenwise Holdings Limited,JJXN,主板,L,20180822,,1000.0,KYG3962W1107,HKD
+01787.HK,HK,山东黄金,山东黄金矿业股份有限公司,"Shandong Gold Mining Co., Ltd.",SDHJ,主板,L,20180928,,250.0,CNE1000036N7,HKD
+01788.HK,HK,国泰君安国际,国泰君安国际控股有限公司,Guotai Junan International Holdings Ltd.,GTJAGJ,主板,L,20100708,,1000.0,HK0000065869,HKD
+01789.HK,HK,爱康医疗,爱康医疗控股有限公司,Ak Medical Holdings Limited,AKYL,主板,L,20171220,,2000.0,KYG020141019,HKD
+01797.HK,HK,东方甄选,东方甄选控股有限公司,East Buy Holding Limited,DFZX,主板,L,20190328,,500.0,KYG5313A1013,HKD
+01798.HK,HK,大唐新能源,中国大唐集团新能源股份有限公司,"China Datang Corporation Renewable Power Co., Limited",DTXNY,主板,L,20101217,,1000.0,CNE100000X69,HKD
+01800.HK,HK,中国交通建设,中国交通建设股份有限公司,China Communications Construction Company Limited,ZGJTJS,主板,L,20061215,,1000.0,CNE1000002F5,HKD
+01801.HK,HK,信达生物,信达生物制药,"Innovent Biologics, Inc.",XDSW,主板,L,20181031,,500.0,KYG4818G1010,HKD
+01810.HK,HK,小米集团-W,小米集团,Xiaomi Corporation,XMJTW,主板,L,20180709,,200.0,KYG9830T1067,HKD
+01811.HK,HK,中广核新能源,中国广核新能源控股有限公司,"CGN New Energy Holdings Co., Ltd.",ZGHXNY,主板,L,20141003,,2000.0,BMG202981087,HKD
+01816.HK,HK,中广核电力,中国广核电力股份有限公司,"CGN Power Co.,Ltd.",ZGHDL,主板,L,20141210,,1000.0,CNE100001T80,HKD
+01818.HK,HK,招金矿业,招金矿业股份有限公司,Zhaojin Mining Industry Company Limited,ZJKY,主板,L,20061208,,500.0,CNE1000004R6,HKD
+01828.HK,HK,富卫集团,富卫集团有限公司,FWD Group Holdings Limited,FWJT,主板,L,20250707,,100.0,KYG370481080,HKD
+01833.HK,HK,平安好医生,平安健康医疗科技有限公司,Ping An Healthcare And Technology Company Limited,PAHYS,主板,L,20180504,,100.0,KYG711391022,HKD
+01836.HK,HK,九兴控股,九兴控股有限公司,Stella International Holdings Limited,JXKG,主板,L,20070706,,500.0,KYG846981028,HKD
+01855.HK,HK,中庆股份,中庆环境股份有限公司,Zonqing Environmental Limited,ZQGF,主板,L,20210106,,2000.0,KYG989A21197,HKD
+01858.HK,HK,春立医疗,北京市春立正达医疗器械股份有限公司,"Beijing Chunlizhengda Medical Instruments Co., Ltd.",CLYL,主板,L,20150311,,250.0,CNE100001TP1,HKD
+01860.HK,HK,汇量科技,汇量科技有限公司,Mobvista Inc.,HLKJ,主板,L,20181212,,1000.0,KYG622681008,HKD
+01866.HK,HK,中国心连心化肥,中国心连心化肥有限公司,China XLX Fertiliser Ltd.,ZGXLXHF,主板,L,20091208,,1000.0,SG1V07936171,HKD
+01876.HK,HK,百威亚太,百威亚太控股有限公司,Budweiser Brewing Company APAC Limited,BWYT,主板,L,20190930,,100.0,KYG1674K1013,HKD
+01877.HK,HK,君实生物,上海君实生物医药科技股份有限公司,"Shanghai Junshi Biosciences Co., Ltd.",JSSW,主板,L,20181224,,200.0,CNE100003FF7,HKD
+01879.HK,HK,曦智科技-P,上海曦智科技股份有限公司,"Shanghai Xizhi Technology Co., Ltd.",XZKJP,主板,L,20260428,,15.0,CNE100007KM4,HKD
+01880.HK,HK,中国中免,中国旅游集团中免股份有限公司,China Tourism Group Duty Free Corporation Limited,ZGZM,主板,L,20220825,,100.0,CNE100004YZ4,HKD
+01882.HK,HK,海天国际,海天国际控股有限公司,Haitian International Holdings Ltd.,HTGJ,主板,L,20061222,,1000.0,KYG4232C1087,HKD
+01883.HK,HK,中信国际电讯,中信国际电讯集团有限公司,CITIC Telecom International Holdings Ltd.,ZXGJDX,主板,L,20070403,,1000.0,HK1883037637,HKD
+01888.HK,HK,建滔积层板,建滔积层板控股有限公司,Kingboard Laminates Holdings Limited,JTJCB,主板,L,20061207,,500.0,KYG5257K1076,HKD
+01896.HK,HK,猫眼娱乐,猫眼娱乐,Maoyan Entertainment,MYYL,主板,L,20190204,,200.0,KYG5804A1076,HKD
+01898.HK,HK,中煤能源,中国中煤能源股份有限公司,"China Coal Energy Co., Ltd.",ZMNY,主板,L,20061219,,1000.0,CNE100000528,HKD
+01907.HK,HK,中国旭阳集团,中国旭阳集团有限公司,China Risun Group Limited,ZGXYJT,主板,L,20190315,,1000.0,KYG2120H1065,HKD
+01908.HK,HK,建发国际集团,建发国际投资集团有限公司,C&D International Investment Group Limited,JFGJJT,主板,L,20140526,,1000.0,KYG3165D1097,HKD
+01910.HK,HK,新秀丽,新秀丽集团有限公司,Samsonite Group S.A.,XXL,主板,L,20110616,,300.0,LU0633102719,HKD
+01913.HK,HK,普拉达,PRADA S.p.A.,PRADA S.p.A.,PLD,主板,L,20110624,,100.0,IT0003874101,HKD
+01918.HK,HK,融创中国,融创中国控股有限公司,Sunac China Holdings Ltd.,RCZG,主板,L,20101007,,1000.0,KYG8569A1067,HKD
+01919.HK,HK,中远海控,中远海运控股股份有限公司,"COSCO SHIPPING Holdings Co., Ltd.",ZYHK,主板,L,20050630,,500.0,CNE1000002J7,HKD
+01921.HK,HK,达力普控股,达力普控股有限公司,Dalipal Holdings Limited,DLPKG,主板,L,20191108,,2000.0,KYG2643G1064,HKD
+01928.HK,HK,金沙中国有限公司,金沙中国有限公司,Sands China Ltd.,JSZGYXGS,主板,L,20091130,,400.0,KYG7800X1079,HKD
+01929.HK,HK,周大福,周大福珠宝集团有限公司,Chow Tai Fook Jewellery Group Ltd.,ZDF,主板,L,20111215,,200.0,KYG211461085,HKD
+01942.HK,HK,马可数字科技,马可数字科技控股有限公司,MOG Digitech Holdings Limited,MKSZKJ,主板,L,20200415,,2000.0,KYG6185A1040,HKD
+01951.HK,HK,锦欣生殖,锦欣生殖医疗集团有限公司,Jinxin Fertility Group Limited,JXSZ,主板,L,20190625,,500.0,KYG5140J1013,HKD
+01952.HK,HK,云顶新耀,云顶新耀有限公司,Everest Medicines Limited,YDXY,主板,L,20201009,,500.0,KYG3224E1061,HKD
+01956.HK,HK,中科闻歌(五十),北京中科闻歌科技股份有限公司,"Beijing Zhongke WengAI Science and Technology Co., Ltd.",ZKWGWS,主板,L,20260626,,50.0,CNE100007N80,HKD
+01958.HK,HK,北京汽车,北京汽车股份有限公司,BAIC Motor Corporation Limited,BJQC,主板,L,20141219,,500.0,CNE100001TJ4,HKD
+01963.HK,HK,重庆银行,重庆银行股份有限公司,"Bank Of Chongqing Co.,Ltd.",CQYH,主板,L,20131106,,500.0,CNE100001QN2,HKD
+01969.HK,HK,中国春来,中国春来教育集团有限公司,"China Chunlai Education Group Co., Ltd.",ZGCL,主板,L,20180913,,1000.0,KYG2121L1068,HKD
+01972.HK,HK,太古地产,太古地产有限公司,Swire Properties Ltd.,TGDC,主板,L,20120118,,200.0,HK0000063609,HKD
+01988.HK,HK,民生银行,中国民生银行股份有限公司,"China Minsheng Banking Corp., Ltd.",MSYH,主板,L,20091126,,500.0,CNE100000HF9,HKD
+01989.HK,HK,广合科技,广州广合科技股份有限公司,Delton Technology (Guangzhou) Inc.,GHKJ,主板,L,20260320,,100.0,CNE100007HC1,HKD
+01992.HK,HK,复星旅游文化,复星旅游文化集团,Fosun Tourism Group,FXLYWH,主板,D,20181214,20250320,200.0,KYG365731069,HKD
+01997.HK,HK,九龙仓置业,九龙仓置业地产投资有限公司,Wharf Real Estate Investment Company Limited,JLCZY,主板,L,20171123,,1000.0,KYG9593A1040,HKD
+01999.HK,HK,敏华控股,敏华控股有限公司,Man Wah Holdings Ltd.,MHKG,主板,L,20100409,,400.0,BMG5800U1071,HKD
+02005.HK,HK,石四药集团,石四药集团有限公司,SSY Group Limited,SSYJT,主板,L,20051220,,2000.0,KYG8406X1034,HKD
+02007.HK,HK,碧桂园,碧桂园控股有限公司,Country Garden Holdings Company Limited,BGY,主板,L,20070420,,1000.0,KYG245241032,HKD
+02009.HK,HK,金隅集团,北京金隅集团股份有限公司,BBMG Corporation,JYJT,主板,L,20090729,,1000.0,CNE100000F20,HKD
+02013.HK,HK,微盟集团,微盟集团,Weimob Inc.,WMJT,主板,L,20190115,,1000.0,KYG9T20A1060,HKD
+02015.HK,HK,理想汽车-W,理想汽车,Li Auto Inc.,LXQCW,主板,L,20210812,,100.0,KYG5479M1050,HKD
+02016.HK,HK,浙商银行,浙商银行股份有限公司,"China Zheshang Bank Co., Ltd.",ZSYH,主板,L,20160330,,1000.0,CNE1000025S9,HKD
+02018.HK,HK,瑞声科技,瑞声科技控股有限公司,AAC Technologies Holdings Inc.,RSKJ,主板,L,20050809,,500.0,KYG2953R1149,HKD
+02020.HK,HK,安踏体育,安踏体育用品有限公司,ANTA Sports Products Limited,ATTY,主板,L,20070710,,200.0,KYG040111059,HKD
+02026.HK,HK,小马智行-W,小马智行,Pony AI Inc.,XMZXW,主板,L,20251106,,100.0,KYG7171B1068,HKD
+02038.HK,HK,富智康集团,富智康集团有限公司,FIH Mobile Limited,FZKJT,主板,L,20050203,,1000.0,KYG3472Y1199,HKD
+02039.HK,HK,中集集团,中国国际海运集装箱(集团)股份有限公司,"China International Marine Containers (Group) Co., Ltd.",ZJJT,主板,L,20121219,,100.0,CNE100001NN9,HKD
+02050.HK,HK,三花智控,浙江三花智能控制股份有限公司,"Zhejiang Sanhua Intelligent Controls Co., Ltd.",SHZK,主板,L,20250623,,100.0,CNE100006Z79,HKD
+02057.HK,HK,中通快递-W,中通快递(开曼)有限公司,ZTO Express (Cayman) Inc.,ZTKDW,主板,L,20200929,,50.0,KYG9897K1058,HKD
+02068.HK,HK,中铝国际,中铝国际工程股份有限公司,China Aluminum International Engineering Corporation Limited,ZLGJ,主板,L,20120706,,1000.0,CNE100001F78,HKD
+02096.HK,HK,先声药业,先声药业集团有限公司,Simcere Pharmaceutical Group Limited,XSYY,主板,L,20201027,,1000.0,HK0000658531,HKD
+02097.HK,HK,蜜雪集团,蜜雪冰城股份有限公司,MIXUE Group,MXJT,主板,L,20250303,,100.0,CNE100006T36,HKD
+02099.HK,HK,中国黄金国际,中国黄金国际资源有限公司,China Gold International Resources Corp. Ltd.,ZGHJGJ,主板,L,20101201,,100.0,CA16890P1036,HKD
+02105.HK,HK,来凯医药-B,来凯医药有限公司,"Laekna, Inc.",LKYYB,主板,L,20230629,,500.0,KYG5340S1093,HKD
+02121.HK,HK,创新奇智,创新奇智科技集团股份有限公司,"AInnovation Technology Group Co., Ltd",CXQZ,主板,L,20220127,,100.0,CNE1000055Z1,HKD
+02128.HK,HK,中国联塑,中国联塑集团控股有限公司,China Lesso Group Holdings Limited,ZGLS,主板,L,20100623,,1000.0,KYG2157Q1029,HKD
+02142.HK,HK,和铂医药-B,和铂医药控股有限公司,HBM Holdings Limited,HBYYB,主板,L,20201210,,1000.0,KYG4403H1002,HKD
+02145.HK,HK,上美股份,上海上美化妆品股份有限公司,"Shanghai Chicmax Cosmetic Co., Ltd.",SMGF,主板,L,20221222,,100.0,CNE100005MX1,HKD
+02155.HK,HK,森松国际,森松国际控股有限公司,Morimatsu International Holdings Company Limited,SSGJ,主板,L,20210628,,1000.0,HK0000709128,HKD
+02157.HK,HK,乐普生物,乐普生物科技股份有限公司,"Lepu Biopharma Co., Ltd.",LPSW,主板,L,20220223,,1000.0,CNE100004SM4,HKD
+02158.HK,HK,医渡科技,医渡科技有限公司,Yidu Tech Inc.,YDKJ,主板,L,20210115,,100.0,KYG9845C1069,HKD
+02162.HK,HK,康诺亚-B,康诺亚生物医药科技有限公司,Keymed Biosciences Inc.,KNYB,主板,L,20210708,,500.0,KYG5252B1023,HKD
+02169.HK,HK,沧港铁路,沧港铁路有限公司,Canggang Railway Limited,CGTL,主板,L,20201023,,2000.0,KYG1820D1189,HKD
+02171.HK,HK,科济药业-B,科济药业控股有限公司,CARsgen Therapeutics Holdings Limited,KJYYB,主板,L,20210618,,500.0,KYG1996C1006,HKD
+02172.HK,HK,微创脑科学,微创脑科学有限公司,MicroPort NeuroScientific Corporation,WCNKX,主板,L,20220715,,1000.0,KYG6083E1098,HKD
+02186.HK,HK,绿叶制药,绿叶制药集团有限公司,Luye Pharma Group Ltd.,LYZY,主板,L,20140709,,500.0,BMG570071099,HKD
+02192.HK,HK,医脉通,医脉通科技有限公司,"Medlive Technology Co., Ltd.",YMT,主板,L,20210715,,500.0,KYG5961B1041,HKD
+02196.HK,HK,复星医药,上海复星医药(集团)股份有限公司,"Shanghai Fosun Pharmaceutical (Group) Co., Ltd.",FXYY,主板,L,20121030,,500.0,CNE100001M79,HKD
+02202.HK,HK,万科企业,万科企业股份有限公司,"China Vanke Co., Ltd.",WKQY,主板,L,20140625,,100.0,CNE100001SR9,HKD
+02208.HK,HK,金风科技,金风科技股份有限公司,"Goldwind Science & Technology Co., Ltd.",JFKJ,主板,L,20101008,,200.0,CNE100000PP1,HKD
+02218.HK,HK,安德利果汁,烟台北方安德利果汁股份有限公司,"Yantai North Andre Juice Co., Ltd.",ADLGZ,主板,L,20110119,,500.0,CNE1000005B7,HKD
+02225.HK,HK,今海医疗科技,今海医疗科技股份有限公司,Jinhai Medical Technology Limited,JHYLKJ,主板,L,20171017,,5000.0,KYG5140Y1162,HKD
+02228.HK,HK,晶泰控股,晶泰控股有限公司,XtalPi Holdings Limited,JTKG,主板,L,20240613,,1000.0,KYG7S12M1051,HKD
+02232.HK,HK,晶苑国际,晶苑国际集团有限公司,Crystal International Group Limited,JYGJ,主板,L,20171103,,500.0,KYG2701R1011,HKD
+02233.HK,HK,西部水泥,中国西部水泥有限公司,West China Cement Limited,XBSN,主板,L,20100823,,2000.0,JE00B3MW7P88,HKD
+02238.HK,HK,广汽集团,广州汽车集团股份有限公司,"Guangzhou Automobile Group Co., Ltd.",GQJT,主板,L,20100830,,2000.0,CNE100000Q35,HKD
+02249.HK,HK,晶合集成,合肥晶合集成电路股份有限公司,Nexchip Semiconductor Corporation,JHJC,主板,L,20260710,,100.0,CNE100007Q87,HKD
+02252.HK,HK,微创机器人-B,上海微创医疗机器人(集团)股份有限公司,"Shanghai MicroPort MedBot (Group) Co., Ltd.",WCJQRB,主板,L,20211102,,500.0,CNE100004QP1,HKD
+02255.HK,HK,海昌海洋公园,海昌海洋公园控股有限公司,Haichang Ocean Park Holdings Ltd.,HCHYGY,主板,L,20140313,,1000.0,KYG4231A1114,HKD
+02259.HK,HK,紫金黄金国际,紫金黄金国际有限公司,Zijin Gold International Company Limited,ZJHJGJ,主板,L,20250930,,100.0,HK0001200002,HKD
+02268.HK,HK,药明合联,药明合联生物技术有限公司,WuXi XDC Cayman Inc.,YMHL,主板,L,20231117,,500.0,KYG9808A1058,HKD
+02269.HK,HK,药明生物,药明生物技术有限公司,Wuxi Biologics (Cayman) Inc.,YMSW,主板,L,20170613,,500.0,KYG970081173,HKD
+02272.HK,HK,科拓股份,厦门科拓通讯技术股份有限公司,Keytop Parking Inc.,KTGF,主板,L,20260626,,60.0,CNE100007NS5,HKD
+02273.HK,HK,固生堂,固生堂控股有限公司,Gushengtang Holdings Limited,GST,主板,L,20211210,,100.0,KYG4212K1040,HKD
+02276.HK,HK,康耐特光学,上海康耐特光学科技集团股份有限公司,"Shanghai Conant Optical Co., Ltd.",KNTGX,主板,L,20211216,,100.0,CNE100004Z14,HKD
+02282.HK,HK,美高梅中国,美高梅中国控股有限公司,MGM China Holdings Limited,MGMZG,主板,L,20110603,,400.0,KYG607441022,HKD
+02285.HK,HK,泉峰控股,泉峰控股有限公司,Chervon Holdings Limited,QFKG,主板,L,20211230,,100.0,HK0000811882,HKD
+02291.HK,HK,心泰医疗,乐普心泰医疗科技(上海)股份有限公司,"Lepu Scientech Medical Technology (Shanghai) Co., Ltd.",XTYL,主板,L,20221108,,1000.0,CNE1000057M5,HKD
+02313.HK,HK,申洲国际,申洲国际集团控股有限公司,Shenzhou International Group Holdings Limited,SZGJ,主板,L,20051124,,100.0,KYG8087W1015,HKD
+02314.HK,HK,理文造纸,理文造纸有限公司,Lee & Man Paper Manufacturing Limited,LWZZ,主板,L,20030926,,1000.0,KYG5427W1309,HKD
+02315.HK,HK,百奥赛图-B,百奥赛图(北京)医药科技股份有限公司,"Biocytogen Pharmaceuticals (Beijing) Co., Ltd.",BASTB,主板,L,20220901,,500.0,CNE100005D27,HKD
+02318.HK,HK,中国平安,中国平安保险(集团)股份有限公司,"Ping An Insurance (Group) Company of China, Ltd.",ZGPA,主板,L,20040624,,500.0,CNE1000003X6,HKD
+02319.HK,HK,蒙牛乳业,中国蒙牛乳业有限公司,China Mengniu Dairy Company Limited,MNRY,主板,L,20040610,,1000.0,KYG210961051,HKD
+02328.HK,HK,中国财险,中国人民财产保险股份有限公司,PICC Property and Casualty Company Limited,ZGCX,主板,L,20031106,,2000.0,CNE100000593,HKD
+02331.HK,HK,李宁,李宁有限公司,Li Ning Co. Ltd.,LN,主板,L,20040628,,500.0,KYG5496K1242,HKD
+02333.HK,HK,长城汽车,长城汽车股份有限公司,Great Wall Motor Company Limited,CCQC,主板,L,20031215,,500.0,CNE100000338,HKD
+02335.HK,HK,麦科医药-B,陕西麦科奥特医药科技股份有限公司,"Shaanxi Micot Pharmaceutical Technology Co., Ltd.",MKYYB,主板,L,20260624,,200.0,CNE100007Q79,HKD
+02338.HK,HK,潍柴动力,潍柴动力股份有限公司,"Weichai Power Co., Ltd.",WCDL,主板,L,20040311,,1000.0,CNE1000004L9,HKD
+02343.HK,HK,太平洋航运,太平洋航运集团有限公司,Pacific Basin Shipping Limited,TPYHY,主板,L,20040714,,1000.0,BMG684371393,HKD
+02356.HK,HK,大新银行集团,大新银行集团有限公司,Dah Sing Banking Group Ltd.,DXYHJT,主板,L,20040630,,400.0,HK2356013600,HKD
+02357.HK,HK,中航科工,中国航空科技工业股份有限公司,AviChina Industry & Technology Company Limited,ZHKG,主板,L,20031030,,1000.0,CNE1000001Y8,HKD
+02359.HK,HK,药明康德,无锡药明康德新药开发股份有限公司,"Wuxi Apptec Co., Ltd.",YMKD,主板,L,20181213,,100.0,CNE100003F19,HKD
+02362.HK,HK,金川国际,金川集团国际资源有限公司,Jinchuan Group International Resources Co. Ltd,JCGJ,主板,L,20031027,,1000.0,KYG5138B1023,HKD
+02367.HK,HK,巨子生物,巨子生物控股有限公司,"Giant Biogene Holding Co., Ltd",JZSW,主板,L,20221104,,200.0,KYG3887G1091,HKD
+02378.HK,HK,保诚,保诚有限公司,Prudential plc,BC,主板,L,20100525,,50.0,GB0007099541,HKD
+02380.HK,HK,中国电力,中国电力国际发展有限公司,China Power International Development Limited,ZGDL,主板,L,20041015,,1000.0,HK2380027329,HKD
+02382.HK,HK,舜宇光学科技,舜宇光学科技(集团)有限公司,Sunny Optical Technology (Group) Company Limited,SYGXKJ,主板,L,20070615,,100.0,KYG8586D1097,HKD
+02386.HK,HK,中石化炼化工程,中石化炼化工程(集团)股份有限公司,"SINOPEC Engineering (Group) Co., Ltd.",ZSHLHGC,主板,L,20130523,,500.0,CNE100001NV2,HKD
+02388.HK,HK,中银香港,中银香港(控股)有限公司,BOC Hong Kong (Holdings) Ltd.,ZYXG,主板,L,20020725,,500.0,HK2388011192,HKD
+02400.HK,HK,心动公司,心动有限公司,XD Inc.,XDGS,主板,L,20191212,,200.0,KYG9830N1097,HKD
+02402.HK,HK,亿华通,北京亿华通科技股份有限公司,"Beijing SinoHytec Co., Ltd.",YHT,主板,L,20230112,,50.0,CNE100005RX0,HKD
+02407.HK,HK,高视医疗,高视医疗科技有限公司,Gaush Meditech Ltd,GSYL,主板,L,20221212,,100.0,KYG3902N1051,HKD
+02410.HK,HK,同源康医药-B,浙江同源康医药股份有限公司,"TYK Medicines, Inc",TYKYYB,主板,L,20240820,,500.0,CNE100006L34,HKD
+02419.HK,HK,德康农牧,四川德康农牧食品集团股份有限公司,Dekon Food And Agriculture Group,DKNM,主板,L,20231206,,100.0,CNE1000068G4,HKD
+02423.HK,HK,贝壳-W,贝壳控股有限公司,KE Holdings Inc.,BKW,主板,L,20220511,,100.0,KYG5223Y1089,HKD
+02429.HK,HK,友宝在线,北京友宝在线科技股份有限公司,Beijing UBOX Online Technology Corp.,YBZX,主板,L,20231103,,500.0,CNE1000068H2,HKD
+02431.HK,HK,佑驾创新,深圳佑驾创新科技股份有限公司,"Minieye Technology Co., Ltd.",YJCX,主板,L,20241227,,200.0,CNE100006QM3,HKD
+02432.HK,HK,越疆,深圳市越疆科技股份有限公司,Shenzhen Dobot Corp Ltd,YJ,主板,L,20241223,,200.0,CNE100006QF7,HKD
+02443.HK,HK,汽车街,汽车街发展有限公司,Autostreets Development Limited,QCJ,主板,L,20240531,,200.0,KYG0670R1020,HKD
+02453.HK,HK,美中嘉和,美中嘉和医学技术发展集团股份有限公司,"Concord Healthcare Group Co., Ltd.",MZJH,主板,L,20240109,,200.0,CNE100006BL7,HKD
+02460.HK,HK,华润饮料,华润饮料(控股)有限公司,China Resources Beverage (Holdings) Company Limited,HRYL,主板,L,20241023,,200.0,KYG2135N1060,HKD
+02465.HK,HK,龙蟠科技,江苏龙蟠科技集团股份有限公司,"Jiangsu Lopal Tech. Group Co., Ltd.",LPKJ,主板,L,20241030,,500.0,CNE100006NC1,HKD
+02469.HK,HK,粉笔,粉笔有限公司,Fenbi Ltd.,FB,主板,L,20230109,,500.0,KYG3413F1046,HKD
+02473.HK,HK,喜相逢集团,喜相逢集团控股有限公司,XXF Group Holdings Limited,XXFJT,主板,L,20231109,,2500.0,KYG9831F1138,HKD
+02475.HK,HK,立讯精密,立讯精密工业股份有限公司,"Luxshare Precision Industry Co., Ltd.",LXJM,主板,L,20260709,,100.0,CNE100007QQ2,HKD
+02476.HK,HK,胜宏科技,胜宏科技(惠州)股份有限公司,"Victory Giant Technology (HuiZhou) Co., Ltd.",SHKJ,主板,L,20260421,,100.0,CNE100007JY1,HKD
+02477.HK,HK,经纬天地,经纬天地控股有限公司,"WellCell Holdings Co., Limited",JWTD,主板,L,20240112,,800.0,KYG9541D1438,HKD
+02487.HK,HK,科笛-B,科笛集团,Cutia Therapeutics,KDB,主板,L,20230612,,200.0,KYG2606C1006,HKD
+02493.HK,HK,迈威生物-B,迈威(上海)生物科技股份有限公司,"Mabwell (Shanghai) Bioscience Co., Ltd.",MWSWB,主板,L,20260428,,200.0,CNE100007HT5,HKD
+02498.HK,HK,速腾聚创,速腾聚创科技有限公司,"RoboSense Technology Co., Ltd",STJC,主板,L,20240105,,100.0,KYG7611S1075,HKD
+02506.HK,HK,讯飞医疗科技,讯飞医疗科技股份有限公司,"Xunfei Healthcare Technology Co., Ltd.",XFYLKJ,主板,L,20241230,,50.0,CNE100006MP5,HKD
+02507.HK,HK,西锐,西锐飞机有限公司,Cirrus Aircraft Limited,XR,主板,L,20240712,,100.0,KYG2151G1001,HKD
+02510.HK,HK,德翔海运,德翔海运有限公司,T.S. Lines Limited,DXHY,主板,L,20241101,,1000.0,HK0001078598,HKD
+02511.HK,HK,君圣泰医药-B,君圣泰医药,"HighTide Therapeutics, Inc.",JSTYYB,主板,L,20231222,,500.0,KYG4568L1023,HKD
+02513.HK,HK,智谱,北京智谱华章科技股份有限公司,"Z.AI Co., Ltd.",ZP,主板,L,20260108,,100.0,CNE100007DH9,HKD
+02517.HK,HK,锅圈,锅圈食品(上海)股份有限公司,"Guoquan Food (Shanghai) Co., Ltd.",GQ,主板,L,20231102,,400.0,CNE1000068W1,HKD
+02522.HK,HK,一脉阳光,江西一脉阳光集团股份有限公司,"Jiangxi Rimag Group Co., Ltd.",YMYG,主板,L,20240607,,500.0,CNE100006HX9,HKD
+02525.HK,HK,禾赛-W,禾赛科技,Hesai Group,HSW,主板,L,20250916,,100.0,KYG4417G1148,HKD
+02526.HK,HK,德适-B,杭州德适生物科技股份有限公司,"Hangzhou Diagens Biotechnology Co., Ltd.",DSB,主板,L,20260330,,50.0,CNE100007JC7,HKD
+02533.HK,HK,黑芝麻智能,黑芝麻智能国际控股有限公司,Black Sesame International Holding Limited,HZMZN,主板,L,20240808,,100.0,KYG129301068,HKD
+02550.HK,HK,宜搜科技,宜搜科技控股有限公司,Easou Technology Holdings Limited,YSKJ,主板,L,20240607,,500.0,KYG2904J1040,HKD
+02553.HK,HK,首钢朗泽,北京首钢朗泽科技股份有限公司,"Beijing Shougang Lanzatech Technology Co., Ltd.",SGLZ,主板,L,20260603,,200.0,CNE100006Z95,HKD
+02555.HK,HK,茶百道,四川百茶百道实业股份有限公司,"Sichuan BaiCha BaiDao Industrial Co., Ltd.",CBD,主板,L,20240423,,200.0,CNE100006G23,HKD
+02556.HK,HK,迈富时,迈富时管理有限公司,Marketingforce Management Ltd,MFS,主板,L,20240516,,100.0,KYG6000R1002,HKD
+02562.HK,HK,狮腾控股,狮腾控股有限公司,Synagistics Limited,STKG,主板,L,20220815,,500.0,KYG4515L2058,HKD
+02563.HK,HK,华昊中天医药-B,北京华昊中天生物医药股份有限公司,"Beijing Biostar Pharmaceuticals Co., Ltd.",HHZTYYB,主板,L,20241031,,200.0,CNE100006NB3,HKD
+02565.HK,HK,派格生物医药-B,派格生物医药(杭州)股份有限公司,"PegBio Co., Ltd.",PGSWYYB,主板,L,20250527,,50.0,CNE100006T44,HKD
+02570.HK,HK,重塑能源,上海重塑能源集团股份有限公司,Shanghai REFIRE Group Limited,CSNY,主板,L,20241206,,20.0,CNE100006PJ1,HKD
+02575.HK,HK,轩竹生物-B,轩竹生物科技股份有限公司,"Xuanzhu Biopharmaceutical Co., Ltd.",XZSWB,主板,L,20251015,,500.0,CNE1000074Q1,HKD
+02577.HK,HK,英诺赛科,英诺赛科(苏州)科技股份有限公司,"InnoScience (Suzhou) Technology Holding Co., Ltd.",YNSK,主板,L,20241230,,100.0,CNE100006QG5,HKD
+02579.HK,HK,中伟新材,中伟新材料股份有限公司,"CNGR Advanced Material Co., Ltd.",ZWXC,主板,L,20251117,,200.0,CNE1000076P8,HKD
+02580.HK,HK,奥克斯电气,奥克斯电气有限公司,"AUX Electric Co., Ltd.",AKSDQ,主板,L,20250902,,200.0,KYG0676D1079,HKD
+02582.HK,HK,国富氢能,江苏国富氢能技术装备股份有限公司,"Jiangsu Guofu Hydrogen Energy Equipment Co., Ltd.",GFQN,主板,L,20241115,,50.0,CNE100006N08,HKD
+02583.HK,HK,西普尼,深圳西普尼精密科技股份有限公司,"Shenzhen Hipine Precision Technology Co., Ltd.",XPN,主板,L,20250930,,100.0,CNE1000074P3,HKD
+02586.HK,HK,多点数智,多点数智有限公司,Dmall Inc.,DDSZ,主板,L,20241206,,100.0,VGG3168D1069,HKD
+02587.HK,HK,健康之路,健康之路股份有限公司,HealthyWay Inc.,JKZL,主板,L,20241230,,500.0,KYG4412P1019,HKD
+02588.HK,HK,中银航空租赁,中银航空租赁有限公司,BOC Aviation Ltd.,ZYHKZL,主板,L,20160601,,100.0,SG9999015267,HKD
+02589.HK,HK,沪上阿姨,沪上阿姨(上海)实业股份有限公司,"Auntea Jenny (Shanghai) Industrial Co., Ltd.",HSAY,主板,L,20250508,,30.0,CNE100006V73,HKD
+02590.HK,HK,极智嘉-W,北京极智嘉科技股份有限公司,"Beijing Geekplus Technology Co., Ltd.",JZJW,主板,L,20250709,,200.0,CNE1000070L0,HKD
+02591.HK,HK,银诺医药-B,广州银诺医药集团股份有限公司,"Guangzhou Innogen Pharmaceutical Group Co., Ltd.",YNYYB,主板,L,20250815,,200.0,CNE1000071Q7,HKD
+02595.HK,HK,劲方医药-B,劲方医药科技(上海)股份有限公司,GenFleet Therapeutics (Shanghai) Inc.,JFYYB,主板,L,20250919,,200.0,CNE1000074L2,HKD
+02600.HK,HK,中国铝业,中国铝业股份有限公司,Aluminum Corporation of China Limited,ZGLY,主板,L,20011212,,2000.0,CNE1000001T8,HKD
+02601.HK,HK,中国太保,中国太平洋保险(集团)股份有限公司,"China Pacific Insurance (Group) Co., Ltd.",ZGTB,主板,L,20091223,,200.0,CNE1000009Q7,HKD
+02602.HK,HK,万物云,万物云空间科技服务股份有限公司,Onewo Inc.,WWY,主板,L,20220929,,100.0,CNE100005K85,HKD
+02603.HK,HK,吉宏股份,厦门吉宏科技股份有限公司,"Xiamen Jihong Co., Ltd",JHGF,主板,L,20250527,,500.0,CNE100006XV0,HKD
+02607.HK,HK,上海医药,上海医药集团股份有限公司,"Shanghai Pharmaceuticals Holding Co., Ltd.",SHYY,主板,L,20110520,,100.0,CNE1000012B3,HKD
+02609.HK,HK,佰泽医疗,佰泽医疗集团,Bayzed Health Group Inc,BZYL,主板,L,20250623,,600.0,KYG0893A1004,HKD
+02610.HK,HK,南山铝业国际,南山铝业国际控股有限公司,Nanshan Aluminium International Holdings Limited,NSLYGJ,主板,L,20250325,,100.0,KYG6391R1074,HKD
+02611.HK,HK,国泰海通,国泰海通证券股份有限公司,"Guotai Haitong Securities Co., Ltd.",GTHT,主板,L,20170411,,200.0,CNE100002FK9,HKD
+02616.HK,HK,基石药业-B,基石药业,CStone Pharmaceuticals,JSYYB,主板,L,20190226,,500.0,KYG2588M1006,HKD
+02617.HK,HK,药捷安康-B,药捷安康(南京)科技股份有限公司,"TransThera Sciences (Nanjing), Inc.",YJAKB,主板,L,20250623,,500.0,CNE100006T02,HKD
+02618.HK,HK,京东物流,京东物流股份有限公司,"JD Logistics, Inc.",JDWL,主板,L,20210528,,100.0,KYG5074S1012,HKD
+02627.HK,HK,中慧生物-B,江苏中慧元通生物科技股份有限公司,"Ab&B Bio-Tech CO., LTD. JS",ZHSWB,主板,L,20250811,,200.0,CNE1000071P9,HKD
+02628.HK,HK,中国人寿,中国人寿保险股份有限公司,China Life Insurance Company Limited,ZGRS,主板,L,20031218,,1000.0,CNE1000002L3,HKD
+02629.HK,HK,MIRXES-B,Mirxes Holding Company Limited,Mirxes Holding Company Limited,MIRXESB,主板,L,20250523,,100.0,KYG6152E1052,HKD
+02631.HK,HK,天岳先进,山东天岳先进科技股份有限公司,"SICC Co., Ltd.",TYXJ,主板,L,20250820,,100.0,CNE1000071K0,HKD
+02632.HK,HK,泽景股份,江苏泽景汽车电子股份有限公司,"Jiangsu New Vision Automotive Electronics Co., Ltd.",ZJGF,主板,L,20260324,,50.0,CNE100007J11,HKD
+02635.HK,HK,诺比侃,诺比侃人工智能科技(成都)股份有限公司,"Nuobikan Artificial Intelligence Technology (Chengdu) Co., Ltd.",NBK,主板,L,20251223,,100.0,CNE100007C42,HKD
+02637.HK,HK,海西新药,福建海西新药创制股份有限公司,"Fujian Haixi Pharmaceuticals Co., Ltd.",HXXY,主板,L,20251020,,50.0,CNE100007515,HKD
+02643.HK,HK,曹操出行,曹操出行有限公司,CaoCao Inc.,CCCX,主板,L,20250625,,100.0,KYG1875S1012,HKD
+02648.HK,HK,安井食品,安井食品集团股份有限公司,"Anjoy Foods Group Co., Ltd.",AJSP,主板,L,20250704,,100.0,CNE100006Z87,HKD
+02650.HK,HK,挚达科技,上海挚达科技发展股份有限公司,"Shanghai Zhida Technology Development Co., Ltd.",ZDKJ,主板,L,20251010,,50.0,CNE1000074Z2,HKD
+02652.HK,HK,长风药业,长风药业股份有限公司,"CF PharmTech, Inc.",CFYY,主板,L,20251008,,100.0,CNE1000074R9,HKD
+02655.HK,HK,果下科技,果下科技股份有限公司,"Guoxia Technology Co., Ltd.",GXKJ,主板,L,20251216,,100.0,CNE100007C26,HKD
+02656.HK,HK,健康160,健康160国际有限公司,160 Health International Limited,JK160,主板,L,20250917,,250.0,KYG6S54B1005,HKD
+02659.HK,HK,宝济药业-B,上海宝济药业股份有限公司,"Shanghai Bao Pharmaceuticals Co., Ltd.",BJYYB,主板,L,20251210,,100.0,CNE100007B92,HKD
+02661.HK,HK,轻松健康,轻松健康集团,QingSong Health Corporation,QSJK,主板,L,20251223,,200.0,KYG7314Y1044,HKD
+02665.HK,HK,图达通,Seyond Holdings Ltd.,Seyond Holdings Ltd.,TDT,主板,L,20251210,,500.0,KYG8059U1094,HKD
+02666.HK,HK,环球医疗,通用环球医疗集团有限公司,Genertec Universal Medical Group Company Limited,HQYL,主板,L,20150708,,500.0,HK0000255361,HKD
+02669.HK,HK,中海物业,中海物业集团有限公司,China Overseas Property Holdings Limited,ZHWY,主板,L,20151023,,5000.0,KYG2118M1096,HKD
+02670.HK,HK,云迹(新),北京云迹科技股份有限公司,"Beijing Yunji Technology Co., Ltd.",YJX,主板,L,20251016,,100.0,CNE100007523,HKD
+02672.HK,HK,白鸽在线,白鸽在线(厦门)数字科技股份有限公司,"Baige Online Digital Technology Co., Ltd.",BGZX,主板,L,20260629,,200.0,CNE100007DB2,HKD
+02675.HK,HK,精锋医疗-B,深圳市精锋医疗科技股份有限公司,"Shenzhen Edge Medical Co., Ltd.",JFYLB,主板,L,20260108,,100.0,CNE1000062R4,HKD
+02676.HK,HK,纳芯微,苏州纳芯微电子股份有限公司,"Suzhou Novosense Microelectronics Co., Ltd.",NXW,主板,L,20251208,,100.0,CNE1000079Y4,HKD
+02685.HK,HK,量化派,量化派控股有限公司,Quantgroup Holding Limited,LHP,主板,L,20251127,,500.0,KYG7388D1016,HKD
+02687.HK,HK,卓越睿新(五十),上海卓越睿新数码科技股份有限公司,"Shanghai Able Digital Science&Tech Co., Ltd.",ZYRXWS,主板,L,20251208,,50.0,CNE100007BD2,HKD
+02688.HK,HK,新奥能源,新奥能源控股有限公司,ENN Energy Holdings Limited,XANY,主板,L,20020603,,100.0,KYG3066L1014,HKD
+02689.HK,HK,玖龙纸业,玖龙纸业(控股)有限公司,Nine Dragons Paper (Holdings) Ltd.,JLZY,主板,L,20060303,,1000.0,BMG653181005,HKD
+02691.HK,HK,南华期货股份,南华期货股份有限公司,"Nanhua Futures Co., Ltd.",NHQHGF,主板,L,20251222,,500.0,CNE100007C18,HKD
+02692.HK,HK,兆威机电,深圳市兆威机电股份有限公司,"Shenzhen Zhaowei Machinery & Electronics Co., Ltd.",ZWJD,主板,L,20260309,,100.0,CNE100007HD9,HKD
+02696.HK,HK,复宏汉霖,上海复宏汉霖生物技术股份有限公司,"Shanghai Henlius Biotech, Inc.",FHHL,主板,L,20190925,,100.0,CNE100003N76,HKD
+02697.HK,HK,真健康医疗-B,广东真健康医疗科技开发股份有限公司,"Guangdong True Health Medical Technology Development Co., Ltd.",ZJKYLB,主板,L,20260630,,20.0,CNE100007QR0,HKD
+02698.HK,HK,乐舒适,乐舒适有限公司,Softcare Limited,LSS,主板,L,20251110,,200.0,KYG8263A1058,HKD
+02701.HK,HK,国民技术,国民技术股份有限公司,Nsing Technologies Inc.,GMJS,主板,L,20260323,,200.0,CNE100007HJ6,HKD
+02706.HK,HK,海致科技集团,北京海致科技集团股份有限公司,"Beijing Haizhi Technology Group Co., Ltd.",HZKJJT,主板,L,20260213,,200.0,CNE100007FC5,HKD
+02714.HK,HK,牧原股份,牧原食品集团股份有限公司,"Muyuan Foods Group Co., Ltd.",MYGF,主板,L,20260206,,100.0,CNE100007CV2,HKD
+02715.HK,HK,埃斯顿,南京埃斯顿自动化股份有限公司,"Estun Automation Co., Ltd",ASD,主板,L,20260309,,200.0,CNE100007F15,HKD
+02718.HK,HK,明略科技-W,明略科技,Mininglamp Technology,MLKJW,主板,L,20251103,,40.0,KYG6144L1005,HKD
+02723.HK,HK,深演智能,北京深演智能科技股份有限公司,"Beijing DeepZero Technology Co., Ltd.",SYZN,主板,L,20260527,,100.0,CNE100007LC3,HKD
+02726.HK,HK,瀚天天成,瀚天天成电子科技(厦门)股份有限公司,"Epiworld International Co., Ltd.",HTTC,主板,L,20260330,,50.0,CNE100007J37,HKD
+02727.HK,HK,上海电气,上海电气集团股份有限公司,Shanghai Electric Group Company Limited,SHDQ,主板,L,20050428,,2000.0,CNE100000437,HKD
+02729.HK,HK,凯乐士科技,浙江凯乐士科技集团股份有限公司,"Zhejiang Galaxis Technology Group Co., Ltd.",KLSKJ,主板,L,20260324,,200.0,CNE100007J03,HKD
+02768.HK,HK,国恩科技,青岛国恩科技股份有限公司,"Qingdao Gon Technology Co., Ltd.",GEKJ,主板,L,20260204,,200.0,CNE100007F07,HKD
+02788.HK,HK,创新实业,创新实业集团有限公司,Chuangxin Industries Holdings Limited,CXSY,主板,L,20251124,,500.0,KYG2137R1056,HKD
+02799.HK,HK,中信金融资产,中国中信金融资产管理股份有限公司,"China CITIC Financial Asset Management Co., Ltd.",ZXJRZC,主板,L,20151030,,1000.0,CNE100002367,HKD
+02858.HK,HK,易鑫集团,易鑫集团有限公司,Yixin Group Limited,YXJT,主板,L,20171116,,500.0,KYG9T43R1023,HKD
+02865.HK,HK,钧达股份,海南钧达新能源科技股份有限公司,"Hainan Drinda New Energy Technology Co., Ltd.",JDGF,主板,L,20250508,,100.0,CNE100006JZ0,HKD
+02866.HK,HK,中远海发,中远海运发展股份有限公司,COSCO SHIPPING Development Company Limited,ZYHF,主板,L,20040616,,1000.0,CNE100000536,HKD
+02869.HK,HK,绿城服务,绿城服务集团有限公司,Greentown Service Group Co. Ltd.,LCFW,主板,L,20160712,,2000.0,KYG410121084,HKD
+02877.HK,HK,神威药业,中国神威药业集团有限公司,China Shineway Pharmaceutical Group Limited,SWYY,主板,L,20041202,,1000.0,KYG2110P1000,HKD
+02880.HK,HK,辽港股份,辽宁港口股份有限公司,"Liaoning Port Co., Ltd.",LGGF,主板,L,20060428,,2000.0,CNE1000002Y6,HKD
+02883.HK,HK,中海油田服务,中海油田服务股份有限公司,China Oilfield Services Limited,ZHYTFW,主板,L,20021120,,2000.0,CNE1000002P4,HKD
+02888.HK,HK,渣打集团,渣打集团有限公司,Standard Chartered PLC,ZDJT,主板,L,20021031,,50.0,GB0004082847,HKD
+02889.HK,HK,博泰车联,博泰车联网科技(上海)股份有限公司,Pateo Connect Technology (Shanghai) Corporation,BTCL,主板,L,20250930,,20.0,CNE1000074M0,HKD
+02899.HK,HK,紫金矿业,紫金矿业集团股份有限公司,"Zijin Mining Group Co., Ltd",ZJKY,主板,L,20031223,,2000.0,CNE100000502,HKD
+03200.HK,HK,大族数控,深圳市大族数控科技股份有限公司,"Shenzhen Han'S CNC Technology Co., Ltd.",DZSK,主板,L,20260206,,100.0,CNE100007FF8,HKD
+03268.HK,HK,美格智能,美格智能技术股份有限公司,"MeiG Smart Technology Co., Ltd.",MGZN,主板,L,20260310,,100.0,CNE100007HF4,HKD
+03277.HK,HK,长光辰芯,长春长光辰芯微电子股份有限公司,Gpixel Changchun Microelectronics Inc.,CGCX,主板,L,20260417,,100.0,CNE100007JZ8,HKD
+03288.HK,HK,海天味业,佛山市海天调味食品股份有限公司,Foshan Haitian Flavouring And Food Company Ltd.,HTWY,主板,L,20250619,,100.0,CNE100006Z53,HKD
+03296.HK,HK,华勤技术,华勤技术股份有限公司,"Huaqin Co., Ltd.",HQJS,主板,L,20260423,,100.0,CNE100007KJ0,HKD
+03306.HK,HK,江南布衣,江南布衣有限公司,JNBY Design Limited,JNBY,主板,L,20161031,,500.0,KYG550441045,HKD
+03308.HK,HK,中际旭创,中际旭创股份有限公司,"Zhongji Innolight Co., Ltd.",ZJXC,主板,L,20260730,,50.0,CNE100007SR6,HKD
+03309.HK,HK,希玛医疗,希玛医疗控股有限公司,C-MER Medical Holdings Limited,XMYL,主板,L,20180115,,2000.0,KYG2R51A1053,HKD
+03310.HK,HK,云英谷科技,云英谷科技股份有限公司,"Viewtrix Technology Co., Ltd",YYGKJ,主板,L,20260527,,200.0,CNE100007NC9,HKD
+03311.HK,HK,中国建筑国际,中国建筑国际集团有限公司,China State Construction International Holdings Limited,ZGJZGJ,主板,L,20050708,,2000.0,KYG216771363,HKD
+03317.HK,HK,迅策,深圳迅策科技股份有限公司,"Shenzhen Xunce Technology Co., Ltd.",XC,主板,L,20251230,,100.0,CNE100007CW0,HKD
+03320.HK,HK,华润医药,华润医药集团有限公司,China Resources Pharmaceutical Group Limited,HRYY,主板,L,20161028,,500.0,HK0000311099,HKD
+03323.HK,HK,中国建材,中国建材股份有限公司,China National Building Material Company Limited,ZGJC,主板,L,20060323,,2000.0,CNE1000002N9,HKD
+03328.HK,HK,交通银行,交通银行股份有限公司,"Bank of Communications Co., Ltd.",JTYH,主板,L,20050623,,1000.0,CNE100000205,HKD
+03330.HK,HK,灵宝黄金,灵宝黄金集团股份有限公司,Lingbao Gold Group Company Ltd.,LBHJ,主板,L,20060112,,100.0,CNE1000001H3,HKD
+03339.HK,HK,中国龙工,中国龙工控股有限公司,Lonking Holdings Limited,ZGLG,主板,L,20051117,,1000.0,KYG5636C1078,HKD
+03347.HK,HK,泰格医药,杭州泰格医药科技股份有限公司,"Hangzhou Tigermed Consulting Co., Ltd.",TGYY,主板,L,20200807,,100.0,CNE1000040M1,HKD
+03355.HK,HK,飞速创新,深圳市飞速创新技术股份有限公司,FS.COM Limited,FSCX,主板,L,20260323,,100.0,CNE100007HV1,HKD
+03360.HK,HK,远东宏信,远东宏信有限公司,Far East Horizon Limited,YDHX,主板,L,20110330,,1000.0,HK0000077468,HKD
+03369.HK,HK,秦港股份,秦皇岛港股份有限公司,"Qinhuangdao Port Co., Ltd.",QGGF,主板,L,20131212,,500.0,CNE100001QR3,HKD
+03380.HK,HK,龙光集团,龙光集团有限公司,Logan Group Company Limited,LGJT,主板,L,20131220,,1000.0,KYG555551095,HKD
+03388.HK,HK,创想三维,深圳市创想三维科技股份有限公司,"Shenzhen Creality 3D Technology Co., Ltd.",CXSW,主板,L,20260529,,150.0,CNE100007N98,HKD
+03393.HK,HK,威胜控股,威胜控股有限公司,Wasion Holdings Limited,WSKG,主板,L,20051219,,2000.0,KYG9463P1081,HKD
+03396.HK,HK,联想控股,联想控股股份有限公司,Legend Holdings Corporation,LXKG,主板,L,20150629,,100.0,CNE100001ZT0,HKD
+03606.HK,HK,福耀玻璃,福耀玻璃工业集团股份有限公司,"Fuyao Glass Industry Group Co.,Ltd.",FYBL,主板,L,20150331,,400.0,CNE100001TR7,HKD
+03613.HK,HK,同仁堂国药,北京同仁堂国药有限公司,"Beijing Tong Ren Tang Chinese Medicine Co., Ltd.",TRTGY,主板,L,20180529,,1000.0,HK0000145638,HKD
+03618.HK,HK,重庆农村商业银行,重庆农村商业银行股份有限公司,"Chongqing Rural Commercial Bank Co., Ltd.",CQNCSYYH,主板,L,20101216,,1000.0,CNE100000X44,HKD
+03625.HK,HK,傅里叶,上海傅里叶半导体股份有限公司,"Shanghai FourSemi Semiconductor Co., Ltd.",FLY,主板,L,20260331,,100.0,CNE100007J86,HKD
+03633.HK,HK,中裕能源,中裕能源控股有限公司,Zhongyu Energy Holdings Limited,ZYNY,主板,L,20120711,,1000.0,KYG9891U1334,HKD
+03650.HK,HK,KEEP,Keep Inc.,Keep Inc.,KEEP,主板,L,20230712,,100.0,KYG5244R1083,HKD
+03661.HK,HK,圣邦股份,圣邦微电子(北京)股份有限公司,SG Micro Corp,SBGF,主板,L,20260626,,100.0,CNE100007NR7,HKD
+03668.HK,HK,兖煤澳大利亚,兖煤澳大利亚有限公司,Yancoal Australia Ltd,YMADLY,主板,L,20181206,,100.0,AU000000YAL0,HKD
+03669.HK,HK,永达汽车,中国永达汽车服务控股有限公司,China Yongda Automobiles Services Holdings Limited,YDQC,主板,L,20120712,,500.0,KYG2162W1024,HKD
+03677.HK,HK,正力新能,江苏正力新能电池技术股份有限公司,"Jiangsu Zenergy Battery Technologies Group Co., Ltd.",ZLXN,主板,L,20250414,,300.0,CNE100006VV4,HKD
+03678.HK,HK,弘业期货,苏豪弘业期货股份有限公司,"Soho Holly Futures Co., Ltd.",HYQH,主板,L,20151230,,1000.0,CNE1000023S4,HKD
+03690.HK,HK,美团-W,美团,Meituan,MTW,主板,L,20180920,,100.0,KYG596691041,HKD
+03692.HK,HK,翰森制药,翰森制药集团有限公司,Hansoh Pharmaceutical Group Company Limited,HSZY,主板,L,20190614,,2000.0,KYG549581067,HKD
+03696.HK,HK,英矽智能,英矽智能,InSilico Medicine Cayman TopCo,YXZN,主板,L,20251230,,500.0,KYG4790P1037,HKD
+03698.HK,HK,徽商银行,徽商银行股份有限公司,Huishang Bank Corporation Limited,HSYH,主板,L,20131112,,1000.0,CNE100001QP7,HKD
+03709.HK,HK,赢家时尚,赢家时尚控股有限公司,EEKA Fashion Holdings Limited,YJSS,主板,L,20140627,,500.0,KYG539641053,HKD
+03738.HK,HK,阜博集团,阜博集团有限公司,Vobile Group Limited,FBJT,主板,L,20180104,,1000.0,KYG9390R1103,HKD
+03750.HK,HK,宁德时代,宁德时代新能源科技股份有限公司,"Contemporary Amperex Technology Co., Limited",NDSD,主板,L,20250520,,100.0,CNE100006WS8,HKD
+03759.HK,HK,康龙化成,康龙化成(北京)新药技术股份有限公司,"Pharmaron Beijing Co., Ltd.",KLHC,主板,L,20191128,,100.0,CNE100003PG4,HKD
+03774.HK,HK,亮晴控股,亮晴控股有限公司,Fameglow Holdings Limited,LQKG,主板,L,20260630,,1000.0,KYG3313G1038,HKD
+03800.HK,HK,协鑫科技,协鑫科技控股有限公司,GCL Technology Holdings Limited,XXKJ,主板,L,20071113,,1000.0,KYG3774X1088,HKD
+03808.HK,HK,中国重汽,中国重汽(香港)有限公司,Sinotruk (Hong Kong) Limited,ZGZQ,主板,L,20071128,,500.0,HK3808041546,HKD
+03858.HK,HK,佳鑫国际资源,佳鑫国际资源投资有限公司,Jiaxin International Resources Investment Limited,JXGJZY,主板,L,20250828,,400.0,HK0001188587,HKD
+03866.HK,HK,青岛银行,青岛银行股份有限公司,"Bank of Qingdao Co., Ltd.",QDYH,主板,L,20151203,,500.0,CNE100002391,HKD
+03868.HK,HK,信义能源,信义能源控股有限公司,Xinyi Energy Holdings Limited,XYNY,主板,L,20190528,,2000.0,VGG9833A1049,HKD
+03877.HK,HK,中国船舶租赁,中国船舶集团(香港)航运租赁有限公司,CSSC (Hong Kong) Shipping Company Limited,ZGCBZL,主板,L,20190617,,2000.0,HK0000504214,HKD
+03881.HK,HK,希迪智驾,希迪智驾科技股份有限公司,CiDi Inc.,XDZJ,主板,L,20251219,,100.0,CNE100007BC4,HKD
+03888.HK,HK,金山软件,金山软件有限公司,Kingsoft Corporation Limited,JSRJ,主板,L,20071009,,200.0,KYG5264Y1089,HKD
+03896.HK,HK,金山云,金山云控股有限公司,Kingsoft Cloud Holdings Limited,JSY,主板,L,20221230,,2000.0,KYG5264S1012,HKD
+03898.HK,HK,时代电气,株洲中车时代电气股份有限公司,"Zhuzhou CRRC Times Electric Co., Ltd.",SDDQ,主板,L,20061220,,100.0,CNE1000004X4,HKD
+03899.HK,HK,中集安瑞科,中集安瑞科控股有限公司,CIMC Enric Holdings Limited,ZJARK,主板,L,20060720,,2000.0,KYG2198S1093,HKD
+03900.HK,HK,绿城中国,绿城中国控股有限公司,Greentown China Holdings Limited,LCZG,主板,L,20060713,,500.0,KYG4100M1050,HKD
+03908.HK,HK,中金公司,中国国际金融股份有限公司,China International Capital Corporation Limited,ZJGS,主板,L,20151109,,400.0,CNE100002359,HKD
+03918.HK,HK,金界控股,金界控股有限公司,NagaCorp Ltd.,JJKG,主板,L,20061019,,2000.0,KYG6382M1096,HKD
+03931.HK,HK,中创新航,中创新航科技集团股份有限公司,"CALB Group Co., Ltd.",ZCXH,主板,L,20221006,,100.0,CNE100005LL8,HKD
+03933.HK,HK,联邦制药,联邦制药国际控股有限公司,The United Laboratories International Holdings Limited,LBZY,主板,L,20070615,,2000.0,KYG8813K1085,HKD
+03939.HK,HK,万国黄金集团,万国黄金集团有限公司,Wanguo Gold Group Limited,WGHJJT,主板,L,20120710,,500.0,KYG9430L1150,HKD
+03958.HK,HK,东方证券,东方证券股份有限公司,Orient Securities Company Limited,DFZQ,主板,L,20160708,,400.0,CNE1000027F2,HKD
+03968.HK,HK,招商银行,招商银行股份有限公司,"China Merchants Bank Co., Ltd.",ZSYH,主板,L,20060922,,500.0,CNE1000002M1,HKD
+03969.HK,HK,中国通号,中国铁路通信信号股份有限公司,China Railway Signal & Communication Corporation Limited,ZGTH,主板,L,20150807,,1000.0,CNE1000021L3,HKD
+03978.HK,HK,卓越教育集团,卓越教育集团,China Beststudy Education Group,ZYJYJT,主板,L,20181227,,1000.0,KYG2121W1024,HKD
+03986.HK,HK,兆易创新,兆易创新科技集团股份有限公司,GigaDevice Semiconductor Inc.,ZYCX,主板,L,20260113,,100.0,CNE100007DJ5,HKD
+03988.HK,HK,中国银行,中国银行股份有限公司,Bank of China Ltd.,ZGYH,主板,L,20060601,,1000.0,CNE1000001Z5,HKD
+03990.HK,HK,美的置业,美的置业控股有限公司,Midea Real Estate Holding Limited,MDZY,主板,L,20181011,,200.0,KYG609201085,HKD
+03993.HK,HK,洛阳钼业,洛阳栾川钼业集团股份有限公司,CMOC Group Limited,LYMY,主板,L,20070426,,3000.0,CNE100000114,HKD
+03996.HK,HK,中国能源建设,中国能源建设股份有限公司,China Energy Engineering Corporation Ltd.,ZGNYJS,主板,L,20151210,,2000.0,CNE1000023C8,HKD
+03998.HK,HK,波司登,波司登国际控股有限公司,Bosideng International Holdings Ltd.,BSD,主板,L,20071011,,2000.0,KYG126521064,HKD
+06030.HK,HK,中信证券,中信证券股份有限公司,CITIC Securities Company Limited,ZXZQ,主板,L,20111006,,500.0,CNE1000016V2,HKD
+06031.HK,HK,三一重工,三一重工股份有限公司,"Sany Heavy Industry Co., Ltd.",SYZG,主板,L,20251028,,200.0,CNE1000075S4,HKD
+06049.HK,HK,保利物业,保利物业服务股份有限公司,"Poly Property Services Co., Ltd.",BLWY,主板,L,20191219,,200.0,CNE100003PV3,HKD
+06055.HK,HK,中烟香港,中烟国际(香港)有限公司,China Tobacco International (HK) Company Limited,ZYXG,主板,L,20190612,,1000.0,HK0000503208,HKD
+06060.HK,HK,众安在线,众安在线财产保险股份有限公司,"ZhongAn Online P&C Insurance Co., Ltd.",ZAZX,主板,L,20170928,,100.0,CNE100002QY7,HKD
+06066.HK,HK,中信建投证券,中信建投证券股份有限公司,"China Securities Finance Co., Ltd.",ZXJTZQ,主板,L,20161209,,500.0,CNE100002B89,HKD
+06067.HK,HK,星源材质,深圳市星源材质科技股份有限公司,"Shenzhen Senior Technology Material Co., Ltd.",XYCZ,主板,L,20260623,,500.0,CNE100007PF7,HKD
+06069.HK,HK,盛业,盛业控股集团有限公司,SY Holdings Group Limited,SY,主板,L,20191024,,500.0,KYG8116R1074,HKD
+06078.HK,HK,海吉亚医疗,海吉亚医疗控股有限公司,"Hygeia Healthcare Holdings Co., Limited",HJYYL,主板,L,20200629,,200.0,KYG4712E1035,HKD
+06082.HK,HK,壁仞科技,上海壁仞科技股份有限公司,"Shanghai Biren Technology Co., Ltd.",BRKJ,主板,L,20260102,,200.0,CNE100007DD8,HKD
+06086.HK,HK,方舟健客,方舟云康控股有限公司,Fangzhou Inc.,FZJK,主板,L,20240709,,500.0,KYG3314S1066,HKD
+06088.HK,HK,FIT HON TENG,鸿腾六零八八精密科技股份有限公司,FIT Hon Teng Limited,FITHONTENG,主板,L,20170713,,1000.0,KYG3R83K1037,HKD
+06090.HK,HK,不同集团,不同集团,Butong Group,BTJT,主板,L,20250923,,100.0,KYG1736B1077,HKD
+06098.HK,HK,碧桂园服务,碧桂园服务控股有限公司,Country Garden Services Holdings Company Limited,BGYFW,主板,L,20180619,,1000.0,KYG2453A1085,HKD
+06099.HK,HK,招商证券,招商证券股份有限公司,"China Merchants Securities Co., Ltd.",ZSZQ,主板,L,20161007,,200.0,CNE1000029Z6,HKD
+06106.HK,HK,仙工智能,上海仙工智能科技股份有限公司,"Shanghai Seer Intelligent Technology Co., Ltd.",XGZN,主板,L,20260624,,50.0,CNE100007Q95,HKD
+06110.HK,HK,滔搏,滔搏国际控股有限公司,Topsports International Holdings Limited,TB,主板,L,20191010,,1000.0,KYG8924B1041,HKD
+06127.HK,HK,昭衍新药,北京昭衍新药研究中心股份有限公司,"JOINN Laboratories (China) Co., Ltd.",ZYXY,主板,L,20210226,,100.0,CNE100004BP3,HKD
+06160.HK,HK,百济神州,百济神州有限公司,BeOne Medicines Ltd.,BJSZ,主板,L,20180808,,100.0,CH1391448177,HKD
+06166.HK,HK,剑桥科技,上海剑桥科技股份有限公司,"Cig Shanghai Co., Ltd.",JQKJ,主板,L,20251028,,50.0,CNE1000075T2,HKD
+06168.HK,HK,周六福,周六福珠宝股份有限公司,"Zhou Liu Fu Jewellery Co., Ltd.",ZLF,主板,L,20250626,,100.0,CNE100006Z38,HKD
+06178.HK,HK,光大证券,光大证券股份有限公司,Everbright Securities Company Limited,GDZQ,主板,L,20160818,,200.0,CNE1000029M4,HKD
+06181.HK,HK,老铺黄金,老铺黄金股份有限公司,"Laopu Gold Co., Ltd.",LPHJ,主板,L,20240628,,100.0,CNE100006JG0,HKD
+06185.HK,HK,康希诺生物,康希诺生物股份公司,CanSino Biologics Inc.,KXNSW,主板,L,20190328,,200.0,CNE100003F01,HKD
+06186.HK,HK,中国飞鹤,中国飞鹤有限公司,China Feihe Limited,ZGFH,主板,L,20191113,,1000.0,KYG2121Q1055,HKD
+06196.HK,HK,郑州银行,郑州银行股份有限公司,"Bank of Zhengzhou Co., Ltd.",ZZYH,主板,L,20151223,,1000.0,CNE1000023P0,HKD
+06198.HK,HK,青岛港,青岛港国际股份有限公司,"Qingdao Port International Co., Ltd.",QDG,主板,L,20140606,,1000.0,CNE100001SG2,HKD
+06600.HK,HK,卧安机器人,卧安机器人(深圳)股份有限公司,"OneRobotics (Shenzhen) Co., Ltd.",WAJQR,主板,L,20251230,,100.0,CNE100007DF3,HKD
+06603.HK,HK,IFBH,IFBH Limited,IFBH Limited,IFBH,主板,L,20250630,,200.0,SGXZ26193953,HKD
+06613.HK,HK,蓝思科技,蓝思科技股份有限公司,"Lens Technology Co., Ltd.",LSKJ,主板,L,20250709,,200.0,CNE1000070N6,HKD
+06616.HK,HK,环球新材国际,环球新材国际控股有限公司,Global New Material International Holdings Limited,HQXCGJ,主板,L,20210716,,1000.0,KYG392AS1011,HKD
+06618.HK,HK,京东健康,京东健康股份有限公司,JD Health International Inc.,JDJK,主板,L,20201208,,50.0,KYG5074A1004,HKD
+06636.HK,HK,极视角,山东极视角科技股份有限公司,"Shandong Extreme Vision Technology Co., Ltd.",JSJ,主板,L,20260330,,50.0,CNE100007J94,HKD
+06639.HK,HK,瑞尔集团,瑞尔集团有限公司,Arrail Group Limited,REJT,主板,L,20220322,,500.0,KYG0567M1096,HKD
+06651.HK,HK,五一视界,北京五一视界数字孪生科技股份有限公司,"Beijing 51WORLD Digital Twin Technology Co., Ltd.",WYSJ,主板,L,20251230,,200.0,CNE100007CX8,HKD
+06655.HK,HK,华新建材,华新建材集团股份有限公司,"Huaxin Building Materials Group Co. , Ltd.",HXJC,主板,L,20220328,,100.0,CNE1000057N3,HKD
+06656.HK,HK,思格新能,思格新能源股份有限公司,"Sigenergy Technology Co., Ltd.",SGXN,主板,L,20260416,,100.0,CNE100007JX3,HKD
+06658.HK,HK,溜溜梅,溜溜梅股份有限公司,"Liuliumei Co., Ltd.",LLM,主板,L,20260615,,100.0,CNE100007J29,HKD
+06660.HK,HK,艾美疫苗,艾美疫苗股份有限公司,"AIM Vaccine Co., Ltd.",AMYM,主板,L,20221006,,200.0,CNE100005KF2,HKD
+06666.HK,HK,恒大物业,恒大物业集团有限公司,Evergrande Property Services Group Limited,HDWY,主板,L,20201202,,500.0,KYG3224K1022,HKD
+06675.HK,HK,SENASIC,琻捷电子科技(江苏)股份有限公司,"SENASIC Electronics Technology Co., Ltd.",SENASIC,主板,L,20260617,,200.0,CNE100007N72,HKD
+06680.HK,HK,金力永磁,江西金力永磁科技股份有限公司,"JL Mag Rare-Earth Co., Ltd.",JLYC,主板,L,20220114,,200.0,CNE1000055Y4,HKD
+06681.HK,HK,脑动极光-B,脑动极光医疗科技有限公司,BrainAurora Medical Technology Limited,NDJGB,主板,L,20250108,,1000.0,KYG1300R1083,HKD
+06682.HK,HK,范式智能,范式智能技术集团股份有限公司,"Phancy Group Co., Ltd.",FSZN,主板,L,20230928,,100.0,CNE100005KD7,HKD
+06683.HK,HK,巨星传奇,巨星传奇集团有限公司,Star Plus Legend Holdings Limited,JXCQ,主板,L,20230713,,500.0,KYG8443S1093,HKD
+06687.HK,HK,聚水潭,聚水潭集团股份有限公司,JST Group Corporation Limited,JST,主板,L,20251021,,100.0,KYG8123S1066,HKD
+06690.HK,HK,海尔智家,海尔智家股份有限公司,"Haier Smart Home Co., Ltd.",HEZJ,主板,L,20201223,,200.0,CNE1000048K8,HKD
+06693.HK,HK,赤峰黄金,赤峰吉隆黄金矿业集团股份有限公司,Chifeng Jilong Gold Mining Group Limited,CFHJ,主板,L,20250310,,200.0,CNE100006T51,HKD
+06699.HK,HK,时代天使,时代天使科技有限公司,Angelalign Technology Inc.,SDTS,主板,L,20210616,,200.0,KYG0405D1051,HKD
+06715.HK,HK,鲟龙科技,杭州千岛湖鲟龙科技股份有限公司,"Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd.",XLKJ,主板,L,20260630,,100.0,CNE100007QK5,HKD
+06745.HK,HK,滨化股份,滨化集团股份有限公司,"Befar Group Co., Ltd.",BHGF,主板,L,20260710,,1000.0,CNE100007R29,HKD
+06806.HK,HK,申万宏源,申万宏源集团股份有限公司,"Shenwan Hongyuan Group Co., Ltd.",SWHY,主板,L,20190426,,800.0,CNE100003K53,HKD
+06808.HK,HK,高鑫零售,高鑫零售有限公司,Sun Art Retail Group Ltd.,GXLS,主板,L,20110727,,500.0,HK0000083920,HKD
+06809.HK,HK,澜起科技,澜起科技股份有限公司,"Montage Technology Co., Ltd.",LQKJ,主板,L,20260209,,100.0,CNE100007DX6,HKD
+06818.HK,HK,中国光大银行,中国光大银行股份有限公司,China Everbright Bank Company Limited,ZGGDYH,主板,L,20131220,,1000.0,CNE100001QW3,HKD
+06821.HK,HK,凯莱英,凯莱英医药集团(天津)股份有限公司,"Asymchem Laboratories (Tianjin) Co., Ltd.",KLY,主板,L,20211210,,100.0,CNE100004Z06,HKD
+06826.HK,HK,昊海生物科技,上海昊海生物科技股份有限公司,"Shanghai Haohai Biological Technology Co., Ltd.",HHSWKJ,主板,L,20150430,,100.0,CNE100001W69,HKD
+06855.HK,HK,亚盛医药,亚盛医药集团,Ascentage Pharma Group International,YSYY,主板,L,20191028,,100.0,KYG0519B1023,HKD
+06862.HK,HK,海底捞,海底捞国际控股有限公司,Haidilao International Holding Ltd.,HDL,主板,L,20180926,,1000.0,KYG4290A1013,HKD
+06865.HK,HK,福莱特玻璃,福莱特玻璃集团股份有限公司,"Flat Glass Group Co., Ltd.",FLTBL,主板,L,20151126,,1000.0,CNE100002375,HKD
+06869.HK,HK,长飞光纤光缆,长飞光纤光缆股份有限公司,Yangtze Optical Fibre and Cable Joint Stock Limited Company,CFGXGL,主板,L,20141210,,500.0,CNE100001T72,HKD
+06872.HK,HK,丹诺医药-B,丹诺医药(苏州)股份有限公司,TenNor Therapeutics (Suzhou) Limited,DNYYB,主板,L,20260522,,50.0,CNE100007KG6,HKD
+06881.HK,HK,中国银河,中国银河证券股份有限公司,"China Galaxy Securities Co., Ltd.",ZGYH,主板,L,20130522,,500.0,CNE100001NT6,HKD
+06886.HK,HK,HTSC,华泰证券股份有限公司,"Huatai Securities Co., Ltd.",HTSC,主板,L,20150601,,200.0,CNE100001YQ9,HKD
+06936.HK,HK,顺丰控股,顺丰控股股份有限公司,"S.F. Holding Co., Ltd.",SFKG,主板,L,20241127,,200.0,CNE100006NF4,HKD
+06938.HK,HK,瑞博生物-B,苏州瑞博生物技术股份有限公司,"Suzhou Ribo Life Science Co., Ltd.",RBSWB,主板,L,20260109,,200.0,CNE100007DS6,HKD
+06951.HK,HK,三环集团,潮州三环(集团)股份有限公司,"Chaozhou Three-Circle (Group) Co., Ltd.",SHJT,主板,L,20260709,,100.0,CNE100007RM9,HKD
+06955.HK,HK,博安生物,山东博安生物技术股份有限公司,"Shandong Boan Biotechnology Co., Ltd.",BASW,主板,L,20221230,,200.0,CNE100005RV4,HKD
+06963.HK,HK,阳光保险,阳光保险集团股份有限公司,Sunshine Insurance Group Company Limited,YGBX,主板,L,20221209,,500.0,CNE100005MM4,HKD
+06969.HK,HK,思摩尔国际,思摩尔国际控股有限公司,Smoore International Holdings Limited,SMEGJ,主板,L,20200710,,1000.0,KYG8245V1023,HKD
+06979.HK,HK,珍酒李渡,珍酒李渡集团有限公司,ZJLD Group Inc,ZJLD,主板,L,20230427,,200.0,KYG989BA1027,HKD
+06990.HK,HK,科伦博泰生物,四川科伦博泰生物医药股份有限公司,"Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",KLBTSW,主板,L,20230711,,100.0,CNE1000062J1,HKD
+06993.HK,HK,蓝月亮集团,蓝月亮集团控股有限公司,Blue Moon Group Holdings Limited,LYLJT,主板,L,20201216,,500.0,KYG1193D1097,HKD
+07618.HK,HK,京东工业,京东工业股份有限公司,"JINGDONG Industrials, Inc.",JDGY,主板,L,20251211,,200.0,KYG5140T1094,HKD
+07630.HK,HK,英派药业-B,南京英派药业股份有限公司,"IMPACT Therapeutics, Inc",YPYYB,主板,L,20260513,,200.0,CNE100007LG4,HKD
+07666.HK,HK,剂泰科技-P,剂泰科技(北京)股份有限公司,"Metis TechBio Co., Ltd.",JTKJP,主板,L,20260513,,500.0,CNE100007LD1,HKD
+07688.HK,HK,拓璞数控,上海拓璞数控科技股份有限公司,"Shanghai Top Numerical Control Technology Co., Ltd.",TPSK,主板,L,20260520,,100.0,CNE100007N64,HKD
+09606.HK,HK,映恩生物-B,映恩生物,"Duality Biotherapeutics, Inc.",YESWB,主板,L,20250415,,100.0,KYG2929M1087,HKD
+09611.HK,HK,龙旗科技,上海龙旗科技股份有限公司,"Shanghai Longcheer Technology Co., Ltd.",LQKJ,主板,L,20260122,,100.0,CNE100007DW8,HKD
+09618.HK,HK,京东集团-SW,京东集团股份有限公司,"JD.com, Inc.",JDJTSW,主板,L,20200618,,50.0,KYG8208B1014,HKD
+09626.HK,HK,哔哩哔哩-W,哔哩哔哩股份有限公司,Bilibili Inc.,BLBLW,主板,L,20210329,,20.0,KYG1098A1013,HKD
+09630.HK,HK,芯碁微装,合肥芯碁微电子装备股份有限公司,"Circuit Fabology Microelectronics Equipment Co., Ltd.",XQWZ,主板,L,20260626,,50.0,CNE100007Q53,HKD
+09633.HK,HK,农夫山泉,农夫山泉股份有限公司,"Nongfu Spring Co., Ltd.",NFSQ,主板,L,20200908,,200.0,CNE100004272,HKD
+09636.HK,HK,九方智投控股,九方智投控股有限公司,JF SmartInvest Holdings Ltd,JFZTKG,主板,L,20230310,,100.0,KYG5139W1050,HKD
+09637.HK,HK,礼邦医药-B,礼邦医药(江苏)股份有限公司,Alebund Pharmaceuticals (Jiangsu) Limited,LBYYB,主板,L,20260629,,100.0,CNE100007QD0,HKD
+09658.HK,HK,特海国际,特海国际控股有限公司,SUPER HI INTERNATIONAL HOLDING LTD.,THGJ,主板,L,20221230,,1000.0,KYG8588S1049,HKD
+09660.HK,HK,地平线机器人-W,地平线,Horizon Robotics,DPXJQRW,主板,L,20241024,,600.0,KYG4602S1057,HKD
+09678.HK,HK,云知声,云知声智能科技股份有限公司,"Unisound AI Technology Co., Ltd.",YZS,主板,L,20250630,,20.0,CNE100006Z46,HKD
+09688.HK,HK,再鼎医药,再鼎医药有限公司,Zai Lab Limited,ZDYY,主板,L,20200928,,100.0,KYG9887T1168,HKD
+09690.HK,HK,途虎-W,途虎养车股份有限公司,TUHU Car Inc.,THW,主板,L,20230926,,100.0,KYG912241083,HKD
+09696.HK,HK,天齐锂业,天齐锂业股份有限公司,Tianqi Lithium Corporation,TQLY,主板,L,20220713,,200.0,CNE100005F09,HKD
+09698.HK,HK,万国数据-SW,万国数据控股有限公司,GDS Holdings Limited,WGSJSW,主板,L,20201102,,100.0,KYG3902L1095,HKD
+09699.HK,HK,顺丰同城,杭州顺丰同城实业股份有限公司,"Hangzhou SF Intra-City Industrial Co., Ltd.",SFTC,主板,L,20211214,,200.0,CNE100004SP7,HKD
+09858.HK,HK,优然牧业,中国优然牧业集团有限公司,China Youran Dairy Group Limited,YRMY,主板,L,20210618,,1000.0,KYG2163J1004,HKD
+09860.HK,HK,艾迪康控股,艾迪康控股有限公司,Adicon Holdings Limited,ADKKG,主板,L,20230630,,500.0,KYG0086A1076,HKD
+09863.HK,HK,零跑汽车,浙江零跑科技股份有限公司,"Zhejiang Leapmotor Technology Co., Ltd.",LPQC,主板,L,20220929,,100.0,CNE100005K77,HKD
+09866.HK,HK,蔚来-SW,蔚来集团,NIO Inc.,WLSW,主板,L,20220310,,10.0,KYG6525F1028,HKD
+09868.HK,HK,小鹏集团-W,小鹏集团,XPeng Inc.,XPJTW,主板,L,20210707,,100.0,KYG982AW1003,HKD
+09878.HK,HK,汇通达网络,汇通达网络股份有限公司,"Huitongda Network Co., Ltd.",HTDWL,主板,L,20220218,,100.0,CNE100005600,HKD
+09880.HK,HK,优必选,深圳市优必选科技股份有限公司,Ubtech Robotics Corp Ltd,YBX,主板,L,20231229,,50.0,CNE100006CQ4,HKD
+09885.HK,HK,药师帮,药师帮股份有限公司,YSB Inc.,YSB,主板,L,20230628,,200.0,KYG9879S1003,HKD
+09887.HK,HK,维立志博-B,南京维立志博生物科技股份有限公司,"Nanjing Leads Biolabs Co., Ltd.",WLZBB,主板,L,20250725,,100.0,CNE1000070H8,HKD
+09888.HK,HK,百度集团-W,百度集团股份有限公司,"Baidu, Inc.",BDJTW,主板,L,20210323,,50.0,KYG070341048,HKD
+09890.HK,HK,贪玩,贪玩,Tanwan Inc.,TW,主板,L,20230928,,200.0,KYG989M71072,HKD
+09896.HK,HK,名创优品,名创优品集团控股有限公司,MINISO Group Holding Limited,MCYP,主板,L,20220713,,200.0,KYG6180F1081,HKD
+09898.HK,HK,微博-SW,微博股份有限公司,Weibo Corporation,WBSW,主板,L,20211208,,20.0,KYG9515T1085,HKD
+09899.HK,HK,网易云音乐,网易云音乐股份有限公司,NetEase Cloud Music Inc.,WYYYY,主板,L,20211202,,50.0,KYG2215N1097,HKD
+09901.HK,HK,新东方-S,新东方教育科技(集团)有限公司,New Oriental Education & Technology Group Inc.,XDFS,主板,L,20201109,,100.0,KYG6470A1168,HKD
+09903.HK,HK,天数智芯,上海天数智芯半导体股份有限公司,"Shanghai Iluvatar CoreX Semiconductor Co., Ltd.",TSZX,主板,L,20260108,,100.0,CNE100007DV0,HKD
+09911.HK,HK,赤子城科技,赤子城科技有限公司,Newborn Town Inc.,CZCKJ,主板,L,20191231,,2000.0,KYG6464H1011,HKD
+09922.HK,HK,九毛九,九毛九国际控股有限公司,Jiumaojiu International Holdings Limited,JMJ,主板,L,20200115,,1000.0,KYG5141L1059,HKD
+09923.HK,HK,移卡,移卡有限公司,Yeahka Limited,YK,主板,L,20200601,,400.0,KYG9835C1087,HKD
+09926.HK,HK,康方生物,康方生物科技(开曼)有限公司,"Akeso, Inc.",KFSW,主板,L,20200424,,1000.0,KYG0146B1032,HKD
+09927.HK,HK,赛力斯,赛力斯集团股份有限公司,"Seres Group Co., Ltd.",SLS,主板,L,20251105,,100.0,CNE1000076H5,HKD
+09956.HK,HK,安能物流,安能物流集团有限公司,ANE (Cayman) Inc.,ANWL,主板,D,20211111,20260210,500.0,KYG1904L1014,HKD
+09961.HK,HK,携程集团-S,携程集团有限公司,Trip.com Group Limited,XCJTS,主板,L,20210419,,50.0,KYG9066F1019,HKD
+09966.HK,HK,康宁杰瑞制药-B,康宁杰瑞生物制药,Alphamab Oncology,KNJRZYB,主板,L,20191212,,1000.0,KYG0330A1013,HKD
+09969.HK,HK,诺诚健华,诺诚健华医药有限公司,InnoCare Pharma Limited,NCJH,主板,L,20200323,,1000.0,KYG4783B1032,HKD
+09973.HK,HK,奇瑞汽车,奇瑞汽车股份有限公司,"Chery Automobile Co., Ltd.",QRQC,主板,L,20250925,,100.0,CNE1000073Z4,HKD
+09979.HK,HK,绿城管理控股,绿城管理控股有限公司,Greentown Management Holdings Company Limited,LCGLKG,主板,L,20200710,,1000.0,KYG4102M1033,HKD
+09980.HK,HK,东鹏饮料,东鹏饮料(集团)股份有限公司,"Eastroc Beverage (Group) Co., Ltd.",DPYL,主板,L,20260203,,100.0,CNE100007F72,HKD
+09981.HK,HK,沃尔核材,深圳市沃尔核材股份有限公司,"Shenzhen Woer Heat-Shrinkable Material Co., Ltd.",WEHC,主板,L,20260213,,200.0,CNE100007DY4,HKD
+09985.HK,HK,卫龙美味,卫龙美味全球控股有限公司,WEILONG Delicious Global Holdings Ltd,WLMW,主板,L,20221215,,200.0,KYG9T20T1051,HKD
+09987.HK,HK,百胜中国,百胜中国控股有限公司,"Yum China Holdings, Inc.",BSZG,主板,L,20200910,,50.0,US98850P1093,HKD
+09988.HK,HK,阿里巴巴-W,阿里巴巴集团控股有限公司,Alibaba Group Holding Limited,ALBBW,主板,L,20191126,,100.0,KYG017191142,HKD
+09989.HK,HK,海普瑞,深圳市海普瑞药业集团股份有限公司,"Shenzhen Hepalink Pharmaceutical Group Co.,Ltd.",HPR,主板,L,20200708,,500.0,CNE100003YN2,HKD
+09992.HK,HK,泡泡玛特,泡泡玛特国际集团有限公司,Pop Mart International Group Limited,PPMT,主板,L,20201211,,200.0,KYG7170M1033,HKD
+09993.HK,HK,金辉控股,金辉控股(集团)有限公司,Radiance Holdings (Group) Company Limited,JHKG,主板,L,20201029,,1000.0,KYG7339A1076,HKD
+09995.HK,HK,荣昌生物,荣昌生物制药(烟台)股份有限公司,"RemeGen Co., Ltd.",RCSW,主板,L,20201109,,500.0,CNE1000048G6,HKD
+09996.HK,HK,沛嘉医疗-B,沛嘉医疗有限公司,Peijia Medical Limited,PJYLB,主板,L,20200515,,1000.0,KYG6981F1090,HKD
+09997.HK,HK,康基医疗,康基医疗控股有限公司,Kangji Medical Holdings Limited,KJYL,主板,D,20200629,20251210,500.0,KYG5215A1004,HKD
+09999.HK,HK,网易,网易股份有限公司,"NetEase, Inc.",WY,主板,L,20200611,,100.0,KYG6427A1022,HKD
