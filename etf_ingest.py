@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import math
 import re
 import sys
 import tempfile
@@ -26,6 +27,19 @@ COMMODITY_NAME = re.compile(
 )
 EQUITY_NAME = re.compile(r"股票\s*ETF|股票指数|黄金股|油气股")
 PERMISSION_ERROR = re.compile(r"权限|积分|token|授权|permission|unauthorized", re.IGNORECASE)
+RATE_LIMIT_ERROR = re.compile(r"频率超限|频次超限|每分钟.*超|rate.?limit|too many requests", re.IGNORECASE)
+RATE_LIMIT_QUOTA = re.compile(r"(\d+)\s*次\s*[/／]\s*(分钟|小时|天|日)")
+RATE_LIMIT_PERIODS = {"分钟": 60, "小时": 3600, "天": 86400, "日": 86400}
+
+
+class TushareRateLimitError(RuntimeError):
+    """A quota that stops further requests to this API in the current run."""
+
+    def __init__(self, method: str, retry_after: float, detail: str) -> None:
+        self.method = method
+        self.retry_after = retry_after
+        super().__init__(f"Tushare {method} failed: {detail}; API stopped for this run; "
+                         f"retry no sooner than {retry_after:.0f}s")
 
 
 def value(raw: Any) -> str:
@@ -70,12 +84,28 @@ def classify_etf(row: pd.Series) -> tuple[str, str]:
 
 
 class TushareClient:
-    def __init__(self, pro: Any, interval: float = 0.25) -> None:
+    def __init__(self, pro: Any, interval: float = 0.25,
+                 method_intervals: dict[str, float] | None = None,
+                 wait_long_rate_limit: bool = False) -> None:
         self.pro = pro
         self.interval = interval
+        self.method_intervals = dict(method_intervals or {})
+        if any(not math.isfinite(seconds) or seconds < 0
+               for seconds in (interval, *self.method_intervals.values())):
+            raise ValueError("API intervals must be finite and non-negative")
+        self.next_allowed: dict[str, float] = {}
+        self.wait_long_rate_limit = wait_long_rate_limit
+        self.blocked_rates: dict[str, TushareRateLimitError] = {}
 
     def call(self, method: str, **kwargs: Any) -> pd.DataFrame:
+        if method in self.blocked_rates:
+            raise self.blocked_rates[method]
         for attempt in range(3):
+            wait = self.next_allowed.get(method, 0) - time.monotonic()
+            if wait > 0:
+                print(f"{method}: waiting {wait:.1f}s before next request", flush=True)
+                time.sleep(wait)
+            self.next_allowed[method] = time.monotonic() + self.method_intervals.get(method, 0)
             try:
                 result = getattr(self.pro, method)(**kwargs)
                 if not isinstance(result, pd.DataFrame):
@@ -84,6 +114,22 @@ class TushareClient:
                     time.sleep(self.interval)
                 return result
             except Exception as exc:
+                if RATE_LIMIT_ERROR.search(str(exc)):
+                    limit = RATE_LIMIT_QUOTA.search(str(exc))
+                    period = RATE_LIMIT_PERIODS[limit[2]] if limit else 60
+                    count = max(1, int(limit[1])) if limit else 1
+                    spacing = period / count + 1
+                    self.method_intervals[method] = max(self.method_intervals.get(method, 0), spacing)
+                    # Wait a whole quota window, including earlier processes' requests.
+                    cooldown = max(period + 1.0, self.method_intervals[method])
+                    self.next_allowed[method] = time.monotonic() + cooldown
+                    if attempt == 2 or (period > 60 and not self.wait_long_rate_limit):
+                        error = TushareRateLimitError(method, cooldown, str(exc))
+                        self.blocked_rates[method] = error
+                        raise error from exc
+                    print(f"{method}: rate limit reached; retrying the same request "
+                          f"after {cooldown:.1f}s ({attempt + 1}/2)", file=sys.stderr, flush=True)
+                    continue
                 if PERMISSION_ERROR.search(str(exc)) or attempt == 2:
                     raise RuntimeError(f"Tushare {method} failed: {exc}") from exc
                 time.sleep(2**attempt)

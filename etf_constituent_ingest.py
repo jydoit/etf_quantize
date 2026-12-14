@@ -19,7 +19,7 @@ from typing import Iterable
 
 import pandas as pd
 
-from etf_ingest import PERMISSION_ERROR, TushareClient, atomic_csv, parse_day
+from etf_ingest import PERMISSION_ERROR, RATE_LIMIT_ERROR, TushareClient, TushareRateLimitError, atomic_csv, parse_day
 from etf_market_ingest import combine, ymd
 from tushare_etf_api import tushare_pro_from_env
 
@@ -319,6 +319,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--refresh-daily", action="store_true")
     parser.add_argument("--max-stocks", type=int, help="Limit the number of unique stocks for a trial run")
     parser.add_argument("--interval", type=float, default=1.3, help="Seconds between API calls")
+    parser.add_argument("--wait-long-rate-limit", action="store_true",
+                        help="Wait and retry hourly/daily quotas; default: stop that API for this run")
     args = parser.parse_args(argv)
     if args.start_date and args.from_listing:
         parser.error("--start-date and --from-listing are mutually exclusive")
@@ -347,7 +349,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.aggregate_only:
         return 0
     try:
-        client = TushareClient(tushare_pro_from_env(), interval=args.interval)
+        client = TushareClient(tushare_pro_from_env(), interval=args.interval,
+                              wait_long_rate_limit=args.wait_long_rate_limit)
     except RuntimeError as exc:
         parser.error(str(exc))
     errors: list[dict[str, str]] = []
@@ -380,7 +383,9 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as exc:
             errors.append({"market": market, "ts_code": code, "api": phase, "error": str(exc)})
             print(f"{market} {code}: {exc}", file=sys.stderr, flush=True)
-            if PERMISSION_ERROR.search(str(exc)):
+            if isinstance(exc, TushareRateLimitError) or (
+                PERMISSION_ERROR.search(str(exc)) and not RATE_LIMIT_ERROR.search(str(exc))
+            ):
                 blocked.add(phase)
     atomic_csv(combine(basic_frames, columns=("ts_code", "source_market")), args.output / "basic_catalog.csv")
     atomic_csv(pd.DataFrame(issues, columns=("market", "ts_code", "reason")), args.output / "issues.csv")

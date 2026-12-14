@@ -1,5 +1,7 @@
 # ETF 数据拉取
 
+从已有个股日线构建训练集和训练股票层模型，请查看 [股票网络使用说明](stock_network/README.md)。
+
 `tushare_etf_api.py` 是 ETF 基础信息接口文件，完整覆盖 Tushare `etf_basic` 页面显示的筛选参数和 14 个返回字段，并自动翻页。`etf_ingest.py` 在此基础上关联基金投资类型，下载沪深 ETF 上市以来可获取的全部日线行情。首次运行从上市日期开始，按时间段请求并在返回达到单次 5000 行上限时继续拆分；再次运行只补新交易日。已退市 ETF 也可拉取。
 
 ## 安装与运行
@@ -76,7 +78,7 @@ python etf_market_ingest.py --all --datasets daily adj basket --start-date 20240
 
 官方接口及权限：[ETF 日线](https://tushare.pro/document/2?doc_id=127)、[基金复权因子](https://tushare.pro/document/2?doc_id=199)、[沪市篮子](https://tushare.pro/document/2?doc_id=471)、[深市篮子](https://tushare.pro/document/2?doc_id=472)。篮子接口需要 8000 积分；具体可取日期以接口返回为准。
 
-## 根据 ETF 篮子汇总成分股，再拉取股票信息与历史日线
+## 旧版一体化入口：汇总 ETF 篮子并拉取股票数据
 
 `etf_constituent_ingest.py` 读取已有的 `data/etf_market/pcf/SH/` 和 `SZ/` 月度 CSV，保留每日 ETF、成分代码、数量、现金替代标志等关系；再汇总去重的股票代码，分别调用 A 股 `stock_basic` / `daily`、港股 `hk_basic` / `hk_daily`、美股 `us_basic` / `us_daily`。现金项和无法可靠映射市场的代码单独列出，不发送股票行情请求。港股代码会补齐至五位，美股代码以 `us_basic` 的返回结果确认。某只股票出现在多只 ETF 时，基础信息和日线只按去重后的代码拉取一次。
 
@@ -111,22 +113,50 @@ python etf_market_ingest.py --all --datasets daily adj basket --start-date 20240
 
 该数据源是交易所披露的**每日申赎篮子 PCF**，不是基金实际持仓。部分 QDII ETF 的 PCF 可能只含现金或不含美股代码，因此脚本只能拉取**篮子中可识别且能在对应股票基础接口匹配的**美港股。A、港、美日线均保留原始未复权行情；港股和美股日线需要分别具备相应权限。接口文档：[A 股基础信息](https://tushare.pro/document/1?doc_id=25)、[A 股日线](https://tushare.pro/document/2?doc_id=27)、[港股基础信息](https://tushare.pro/document/2?doc_id=191)、[港股日线](https://tushare.pro/document/2?doc_id=192)、[美股基础信息](https://tushare.pro/document/2?doc_id=252)、[美股日线](https://tushare.pro/document/2?doc_id=254)。
 
-### 一次完成 2023-01-01 至 2026-10-01 的 ETF 成分股日线
+### 仅汇总现有 ETF 篮子中的股票
 
-`etf_stock_history_ingest.py` 是统一入口。它先按 ETF 名录补齐这段时间的沪深 ETF 每日 PCF，再在该日期范围内汇总去重的成分股，最后分别下载 A 股、港股和美股基础信息及 **2023-01-01 至 2026-10-01** 的未复权日线。默认包括名录中目前在市和已退市的 ETF；`--listed-only` 只选目前在市的 ETF。单只 ETF 的 PCF 请求从其上市日与起始日期中较晚者开始；个股日线仍按指定完整日期范围请求，由接口决定上市前有无数据。
+`etf_pcf_stock_aggregate.py` 只读取 `data/etf_market/pcf/SH|SZ/<ETF代码>/<年月>.csv`，不读取 `coverage.json`，**不调用 Tushare，也不下载个股日线**。沪市和深市 PCF 的共同字段是 `trade_date`、`ts_code`、`con_code`、`con_name` 和 `exchange`；沪市金额列为 `sca`，深市为 `sub_cc`/`red_cc`，本脚本不需要这些金额列。只有表头、没有成分行的月份不计入股票清单。
 
-激活已安装 `requirements.txt` 的 Python 环境并配置 Tushare Token 后，在项目根目录手动运行：
-
-```bash
-python etf_stock_history_ingest.py
-```
-
-可先手动查看 ETF 数量而不发起接口请求：
+在项目根目录手动运行，默认统计 2023-01-01 至 2026-10-01 范围内**本地已有**的篮子：
 
 ```bash
-python etf_stock_history_ingest.py --plan
+python etf_pcf_stock_aggregate.py
 ```
 
-脚本支持 `--start-date`、`--end-date`、`--catalog`、`--pcf-output`、`--output`、`--markets`、`--max-stocks` 和 `--interval`。重新请求已有月份 PCF 用 `--refresh-pcf`；重新请求已有基础信息或日线用 `--refresh-basic`、`--refresh-daily`。正常重跑会利用 PCF 覆盖记录与个股文件续拉。输出包括 `data/constituents/pcf_membership.sqlite`、`constituents.csv`、`basic_catalog.csv`、`daily/<市场>/<代码>.csv`、`pcf_errors.csv`、`issues.csv` 和 `errors.csv`。如果任一 ETF 的 PCF 请求失败，脚本会写入 `pcf_errors.csv` 并在股票汇总前停止，避免误将不完整的篮子当作全部成分股。
+可用 `--start-date`、`--end-date`、`--pcf-root` 和 `--output` 调整范围与路径。结果写入 `data/etf_stock_universe/`：`constituents.csv` 是去重股票清单，包含名称、首次/末次出现日期、涉及 ETF 数和 PCF 行数；`etf_stock_links.csv` 保留每只 ETF 与股票的关系；`excluded_pcf_codes.csv` 列出现金项、明显的非股票代码和无法确定市场的代码。`OTH` 等无法确认是美股的代码不会直接混入股票清单。分类只依据 PCF 的代码、交易所和名称，未联网核验证券类型；`etf_stock_history_ingest.py` 现在也是该本地汇总功能的兼容入口。
 
-当前本地 PCF 文件最早为 **2024 年 1 月**；脚本运行时需要相应 Tushare 权限才能补齐 2023 年。数据源没有提供的 ETF/交易日/成分代码不会凭空生成；输出应以实际接口返回为准。
+当前本地 PCF 最早为 **2024 年 1 月**，因此输出只反映已保存的篮子；请求范围写为 2023 年不会生成本地缺失的 2023 年成分数据。
+
+### 第二步：根据去重股票清单集中拉取 Tushare
+
+先手动运行上面的 `etf_pcf_stock_aggregate.py`，确认 `data/etf_stock_universe/constituents.csv` 已生成；再手动运行：
+
+```bash
+python tushare_stock_history_ingest.py
+```
+
+这一步**只读取**第一步生成的 `constituents.csv`，按 `market + ts_code` 一只股票请求一次基础信息和日线；不扫描 PCF，也不重新拉取 ETF 数据。默认日线日期为 **2023-01-01 至 2026-10-01**，与股票首次出现在篮子的日期无关；实际能拿到的交易日取决于该股票上市时间、Tushare 数据及接口权限。支持 A 股、港股和美股。需要提前安装 `requirements.txt` 中的依赖，并设置 `TUSHARE_TOKEN` 或配置 Tushare SDK Token。
+
+先查看将处理多少只股票，不请求 Tushare，也不写文件：
+
+```bash
+python tushare_stock_history_ingest.py --plan
+```
+
+可用 `--markets CN HK US`、`--max-stocks N` 限定请求对象，用 `--start-date`、`--end-date` 调整日线范围。输出位于 `data/etf_stock_market/`：`selected_universe.csv` 为本次选择的股票清单，`basic/<市场>/<代码>.csv` 和 `basic_catalog.csv` 为基础信息，`daily/<市场>/<代码>.csv` 为原始日线，`issues.csv` 记录基础信息未匹配等情况，`errors.csv` 记录接口错误。再次运行会复用已保存的基础信息，并补日线文件前后的日期；要重新查询完整日期范围或补文件内部缺口，可加 `--refresh-daily`。
+
+股票拉取脚本的港股日线默认使用通用 `--interval`（1.3 秒），不再预设每分钟一次的限制；`--hk-daily-interval` 默认 0，表示不增加港股日线的单独等待时间，仍可显式设置该参数。共享请求客户端仅在接口实际报错时识别 `N次/分钟`、`N次/小时`、`N次/天` 或 `N次/日`，按对应周期调整该接口间隔。分钟级超限会等待至少一个完整周期再重试同一请求，最多重试两次；小时或天级超限默认立即停止该接口在本次任务中的后续请求，并将错误写入 `errors.csv`，其他市场接口继续处理。分钟级重试耗尽也会停止该接口。停止后任务返回非零退出码，并提示输出不完整。不同进程使用同一 Token 的请求仍可能共同占用限额。
+
+重新运行港股部分以补拉失败的股票（复用第一步清单及已有基础信息、行情）：
+
+```bash
+python tushare_stock_history_ingest.py --markets HK
+```
+
+如果实际返回的是 `1次/小时`，61 秒间隔无法满足该限额。若选择按小时慢速运行，手动使用下列命令；`--wait-long-rate-limit` 允许遇到小时或天级超限时等待完整周期后重试，`--hk-daily-interval 3601` 让相邻港股日线请求至少间隔 1 小时 1 秒。失败后的第一次请求也可能需要等待额度恢复。每天一次的限额则需要至少 86401 秒。长时间等待会输出提示，可按 Ctrl+C 中断并在之后续跑。
+
+```bash
+python tushare_stock_history_ingest.py --markets HK --hk-daily-interval 3601 --wait-long-rate-limit
+```
+
+港股日线需要单独开通权限，见 [hk_daily 官方文档](https://tushare.pro/document/2?doc_id=192) 和 [权限说明](https://tushare.pro/document/1?doc_id=108)。应确认当前 Token 对应账号已开通相应接口；脚本使用账号实际返回的频次限制。续跑时保持相同的 `--output` 路径以复用已有文件。
